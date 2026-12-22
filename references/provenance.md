@@ -4,7 +4,7 @@ Maintenance record. Not needed to make a figure; read it when updating the skill
 
 ## Reference figure library
 
-Fifteen figures from eight manuscript folders listed in [source_references.txt](../source_references.txt), imported on 22 December 2026 with `scripts/import_reference_figures.py`. Mappings are in [source-manifest.json](source-manifest.json); hashes and measurements are in [extraction-report.json](extraction-report.json) and each example's `provenance.json`. The original manuscript folders were read only.
+Fifteen figures from eight manuscript folders listed in the author's local `source_references.txt` (kept out of the public repository; the mappings are in `source-manifest.json`), imported on 22 December 2026 with `scripts/import_reference_figures.py`. Mappings are in [source-manifest.json](source-manifest.json); hashes and measurements are in [extraction-report.json](extraction-report.json) and each example's `provenance.json`. The original manuscript folders were read only.
 
 | Source key | Figures | Notes |
 | --- | --- | --- |

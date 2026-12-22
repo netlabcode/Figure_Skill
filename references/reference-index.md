@@ -1,6 +1,6 @@
 # Reference figure library
 
-Extracted and visually reviewed on 22 December 2026 from [source_references.txt](../source_references.txt). All fifteen requested figures from eight manuscript folders are preserved here: nine diagrams imported first, then six more (two inline-TikZ overviews, three maps, and one quantitative bar chart). This is a design reference library, not a scientific review or a declaration that every example meets current submission requirements.
+Extracted and visually reviewed on 22 December 2026 from the author's local list of requested figures (`source_references.txt`, not published; see [source-manifest.json](source-manifest.json)). All fifteen requested figures from eight manuscript folders are preserved here: nine diagrams imported first, then six more (two inline-TikZ overviews, three maps, and one quantitative bar chart). This is a design reference library, not a scientific review or a declaration that every example meets current submission requirements.
 
 ## Browse the library
 
