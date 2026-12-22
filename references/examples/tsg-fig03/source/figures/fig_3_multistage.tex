@@ -1,0 +1,58 @@
+% Fig. 3 — three-stage verification (GraphBeautify standard, IEEE profile, 88 mm column)
+% Pattern: pipeline (aligned stack, top->down) + fan-in to Discard + branch to the
+% delayed path. 7 nodes, 7 edges, 1 accent (stage 3, the retained TESLA role).
+% Verified with the GraphBeautify runbook: check_collisions 0/0, check_label_offsets 0/0,
+% no Overfull, content width 85 mm (< 88.9 mm IEEE column), fonts 8/7 pt, lines 0.5/1 pt.
+\documentclass[border=1.5mm]{standalone}
+\usepackage{amsmath,amssymb}
+\input{figstyle.tex}
+\begin{document}
+\newcommand{\ttl}{\footnotesize}
+\newcommand{\sub}{\scriptsize}
+\tikzset{
+  stageA/.style={box, align=center, text width=37mm},
+  stageB/.style={box, align=center, text width=24mm},
+  gw/.style={stageA, draw=black!60, fill=black!6},
+  s1/.style={stageA, draw=oiBlue!70!black, fill=oiSkyBlue!20},
+  s2/.style={stageA, draw=oiOrange!75!black, fill=oiOrange!22},
+  fwd/.style={stageA, rounded corners=2pt, draw=oiBluishGreen!70!black, fill=oiBluishGreen!18},
+  s3/.style={stageB, emph, draw=oiReddishPurple!70!black, fill=oiReddishPurple!16},
+  outc/.style={stageB, rounded corners=2pt, draw=oiReddishPurple!70!black, fill=oiReddishPurple!8},
+  disc/.style={stageB, rounded corners=2pt, draw=black!55, fill=white, text=black!75},
+  rlbl/.style={lbl, above=0pt, right=1.2mm},
+  llbl/.style={lbl, above=0pt, left=1.2mm},
+  blbl/.style={lbl, above=0pt, below=1.2mm},
+  glbl/.style={font=\sffamily\bfseries\scriptsize, text=black!60},
+}
+\begin{tikzpicture}[node distance=5mm]
+% ---------------- immediate path: one centered stack, top -> down (L3) ----------------
+\node[gw] (pub) at (0,0) {\ttl Publisher gateway (Alg.~2)\\[-1pt]{\sub $\sigma=\mathrm{SipHash}(K_f)$,\ \ $\zeta=\mathrm{HMAC}(K_i)$}\\[-1pt]{\sub $\mu=\mathrm{HMAC}(K^{s}_{i_s})$,\ \ $\kappa=K^{s}_{i_s-d}$}};
+\node[s1, below=14mm of pub] (s1) {\ttl Stage 1: admission\\[-1pt]{\sub time window, tag $\sigma$,}\\[-1pt]{\sub duplicate window}};
+\node[s2, below=7mm of s1] (s2) {\ttl Stage 2: authorization\\[-1pt]{\sub HMAC-SHA-256 $\zeta$, group key $K_i$}};
+\node[fwd, below=9mm of s2] (fw) {\ttl Forward to IED\\[-1pt]{\sub group-authenticated forwarding}};
+% ---------------- right column: discard (fan-in) and the delayed path ----------------
+\node[disc, right=9mm of s1] (dc) {\ttl Discard\\[-1pt]{\sub rejected frame}};
+\node[s3, anchor=north] at (dc.south |- fw.north) (s3) {\ttl Stage 3: TESLA\\[-1pt]{\sub buffer if $i_c{+}d > i_r{+}1$;}\\[-1pt]{\sub bounded chain check}\\[-1pt]{\sub on $\kappa$; verify $\mu$}\\[-1pt]{\sub with $K^{s}_{i_c}$ (Alg.~4)}};
+\node[outc, below=6mm of s3] (out) {\ttl Source verified\\[-1pt]{\sub or forgery alarm}\\[-1pt]{\sub if eligible and retained}};
+
+% ---------------- edges: flow (arr), one arrow language (H5) ----------------
+\draw[arr] (pub.south) -- node[rlbl, pos=0.3]{station bus, multicast} (s1.north);
+\draw[arr] (s1.south) -- node[rlbl]{$\sigma$ valid, unique} (s2.north);
+\draw[arr] (s2.south) -- node[rlbl]{$\zeta$ valid} (fw.north);
+\draw[arr] (s1.east) -- (dc.west);
+\node[blbl] at ($(s1.east)!0.5!(dc.west)$) {reject};
+\draw[arr] (s2.east) -| (dc.south);
+\node[blbl] at ($(s2.east)!0.5!(s2.east -| dc.south)$) {reject};
+\draw[arr] (fw.east) -- (fw.east -| s3.west);
+\node[lbl] at ($(fw.east)!0.5!(fw.east -| s3.west) + (0,1.2mm)$) {retain};
+\draw[arr] (s3.south) -- node[llbl]{at disclosure} (out.north);
+
+% ---------------- groups (L4): immediate vs delayed path, labels outside the borders ----
+\begin{scope}[on background layer]
+  \node[groupbox, fit=(s1)(s2)(fw), inner sep=2.5mm] (gimm) {};
+  \node[glbl, anchor=south west] at ([yshift=0.6mm]gimm.north west) {Immediate path};
+  \node[groupbox, fit=(s3)(out), inner sep=2.5mm] (gdel) {};
+  \node[glbl, anchor=north east] at ([yshift=-0.6mm]gdel.south east) {Delayed path};
+\end{scope}
+\end{tikzpicture}
+\end{document}

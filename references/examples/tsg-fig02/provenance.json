@@ -1,0 +1,44 @@
+{
+  "id": "tsg-fig02",
+  "source": "tsg",
+  "number": 2,
+  "title": "Numbered vertical workflow",
+  "asset": "figures/fig2_group_distribution.pdf",
+  "context": "section3_PQsecurity.tex",
+  "source_files": [
+    "figures/fig2_group_distribution.tex",
+    "figures/figstyle.tex"
+  ],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\figures\\fig2_group_distribution.pdf",
+  "sha256": "dec68bf21aecf06474ee0ad4ae919c086623e6fc1a88c97911c3e2548ab2768e",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\section3_PQsecurity.tex",
+  "context_sha256": "edd2f6b3bca03c86afa986588436bcabee1488fab6eb147e9f976518d42bd044",
+  "source_copies": [
+    {
+      "path": "source/figures/fig2_group_distribution.tex",
+      "sha256": "ce89da56f0ab617a5d60713eef4e57f4d793f993efc3498eeced32754d72b917"
+    },
+    {
+      "path": "source/figures/figstyle.tex",
+      "sha256": "6de2a966dab038169f3a8151ada7088e51d8aab85fc1d2a4692fc4ad4ea0bb4f"
+    }
+  ],
+  "transparent_components": [],
+  "page_mm": [
+    85.176,
+    85.434
+  ],
+  "minimum_pdf_text_pt": 4.981,
+  "text_characters": 796,
+  "font_names": [
+    "CMMI5",
+    "CMMI7",
+    "CMR7",
+    "CMSS8",
+    "CMSSBX10",
+    "CMSY7"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

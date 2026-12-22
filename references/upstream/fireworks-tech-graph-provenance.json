@@ -1,0 +1,98 @@
+{
+  "source_repository": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+  "commit": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
+  "review_date": "2026-12-22",
+  "attribution": "fireworks-tech-graph contributors",
+  "license": {
+    "declared_name": "MIT",
+    "copyright_as_shipped": "Copyright (c) 2025 fireworks-tech-graph contributors",
+    "local_copy": "fireworks-tech-graph-LICENSE.txt",
+    "sha256": "a71a3dde0999e54206cc012fd97f358e9407e030b1110bac31aaf83834ea2c6d"
+  },
+  "adaptation": "../animated-presentation-figures.md",
+  "reviewed_files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/LICENSE",
+      "bytes": 1090,
+      "sha256": "a71a3dde0999e54206cc012fd97f358e9407e030b1110bac31aaf83834ea2c6d",
+      "review_scope": "Complete license text; copied byte for byte."
+    },
+    {
+      "path": "SKILL.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/SKILL.md",
+      "bytes": 7540,
+      "sha256": "992681c0b583187793d32cf9dd8d7b559fb3b3294dc06973dba2ac46f33c64eb",
+      "review_scope": "Complete workflow, output routes, verification, and scope."
+    },
+    {
+      "path": "references/motion-effects.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/references/motion-effects.md",
+      "bytes": 22399,
+      "sha256": "c6c8e5c5f485e6bf4eb8c547ecb04df64d82940cd4913f0af7bfe81ecfe4551d",
+      "review_scope": "Motion contract, default timing, supported-scene restrictions, representative scene rules, runtime/CLI and quality contract; scene-specific numerical recipes were not ported."
+    },
+    {
+      "path": "references/composition-quality-contract.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/references/composition-quality-contract.md",
+      "bytes": 4272,
+      "sha256": "fdbac84d6207e57c769e72e2baae1d32868d833aa2aac17fd9727602700485cd",
+      "review_scope": "Complete text."
+    },
+    {
+      "path": "references/svg-layout-best-practices.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/references/svg-layout-best-practices.md",
+      "bytes": 4218,
+      "sha256": "12f3b6fec94d8d4589ea5507ed767a598008386e7eb8e1b02761a5110dc7d146",
+      "review_scope": "Complete text; profile-specific spacing differs from composition guidance."
+    },
+    {
+      "path": "references/visual-quality.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/references/visual-quality.md",
+      "bytes": 2611,
+      "sha256": "8bf72d852216b7685aa85905146ad85f52552448826f9cb544eadfc243231ebd",
+      "review_scope": "Complete text."
+    },
+    {
+      "path": "references/png-export.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/references/png-export.md",
+      "bytes": 2116,
+      "sha256": "2ed2779627d4adbefd5cadb9f381e4059c0e2f6dafb402a9e287ed3b2655d063",
+      "review_scope": "Complete text."
+    },
+    {
+      "path": "docs/CAPABILITIES.md",
+      "url": "https://raw.githubusercontent.com/yizhiyanhua-ai/fireworks-tech-graph/8a6972ba36959aaf3e7d6803fe6fb560f86aa823/docs/CAPABILITIES.md",
+      "bytes": 3929,
+      "sha256": "31d08237be7f6f3226ab8cc9187b58a8590169276d1f5698a7941ee5e430be46",
+      "review_scope": "Complete text."
+    }
+  ],
+  "scope": "Selective English adaptation plus original local storyboard/QC template; no upstream runtime or sample media imported.",
+  "upstream_motion_boundary": "Supported semantic SVG scenes to GIF; not arbitrary topology, PNG/JPEG input, video output, or a general animation player.",
+  "local_extensions": [
+    "Presenter-paced Beamer overlays and native slide animation routes.",
+    "Custom deterministic timeline for unsupported scientific topology.",
+    "Static fallback, reduced-motion and target-application playback checks.",
+    "Retained transparent PNG components with background-specific GIF compositing."
+  ],
+  "external_guidance": [
+    {
+      "url": "https://support.microsoft.com/en-us/powerpoint/add-an-animated-gif-to-a-slide",
+      "scope": "Target application and desktop/web playback distinction",
+      "checked_date": "2026-12-22"
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html",
+      "scope": "Automatic motion pause/stop/hide guidance; no accessibility certification",
+      "checked_date": "2026-12-22"
+    },
+    {
+      "url": "https://ctan.org/pkg/beamer",
+      "scope": "LaTeX presentation and overlay documentation",
+      "checked_date": "2026-12-22"
+    }
+  ],
+  "review_cache": "Removed from the skill package on 2026-12-22; re-clone the pinned revision above to re-review",
+  "validation_status": "Documentation review only. No renderer installed, upstream programs executed, or animation output/playback certified."
+}

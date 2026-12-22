@@ -1,0 +1,34 @@
+{
+  "id": "jjcit-fig01",
+  "source": "jjcit",
+  "number": 1,
+  "title": "Architecture with numbered processing cards",
+  "asset": "figures/fdg_architecture.pdf",
+  "context": "sections/methods.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2027 - JJCIT\\Draft\\LaTeX_Source\\figures\\fdg_architecture.pdf",
+  "sha256": "8c0c8359e77f5178245631993fbc2b66f98f96289b1855c59d71af0fe5c30bb0",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2027 - JJCIT\\Draft\\LaTeX_Source\\sections\\methods.tex",
+  "context_sha256": "ad3b60116cec910677c7a4f9617a28f4273aeb778d802103b398af4685e683d8",
+  "source_copies": [],
+  "transparent_components": [],
+  "page_mm": [
+    146.264,
+    105.766
+  ],
+  "minimum_pdf_text_pt": 8.966,
+  "text_characters": 787,
+  "font_names": [
+    "CMMI10",
+    "CMR10",
+    "CMSY10",
+    "NimbusRomNo9L-Medi",
+    "NimbusRomNo9L-Regu",
+    "NimbusRomNo9L-ReguItal",
+    "StandardSymL",
+    "StandardSymL-Slant_167"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

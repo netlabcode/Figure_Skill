@@ -1,0 +1,30 @@
+{
+  "review_date": "2026-12-22",
+  "sources": {
+    "soar": "C:/Users/Data/09_Manuscripts_UI/Journal/2026 - SOAR/Manuscript_Revision3_20261011",
+    "tsg": "C:/Users/Data/09_Manuscripts_UI/Journal/2026 - TSG Post quantum/3rd_Round/Astra63/LaTeX",
+    "jjcit": "C:/Users/Data/09_Manuscripts_UI/Journal/2027 - JJCIT/Draft/LaTeX_Source",
+    "geothermal": "C:/Users/Data/09_Manuscripts_UI/Journal/2026 Green Data Center/Geothermal_IEEE_Access_Draft_v2",
+    "trace": "C:/Users/Data/09_Manuscripts_UI/Journal/2026 - TRACE Fire TGRS/2026-10-17_paper01_v09",
+    "supergrid": "C:/Users/Data/09_Manuscripts_UI/Journal/2026_SuperGrid",
+    "gentp": "C:/Users/Data/09_Manuscripts_UI/Journal/2026 - Generative Transmission Plan/Paper_Generative_Planing/manuscript/latex",
+    "wampac": "C:/Users/Data/09_Manuscripts_UI/Journal/2026_Routable IEC61850 WAMPAC"
+  },
+  "figures": [
+    {"id": "soar-fig01", "source": "soar", "number": 1, "title": "Equipment and operational workflow", "asset": "figures/fig_graphical_abstract.pdf", "context": "fig_architecture.tex", "source_files": ["figures/architecture_source/Fig1_netSOAR_editable.tex", "figures/architecture_source/components/equipment.tex", "figures/architecture_source/assets/power_system.pdf", "figures/architecture_source/assets/power_system.tex", "figures/architecture_source/assets/approved_reference.png"]},
+    {"id": "tsg-fig01", "source": "tsg", "number": 1, "title": "Physical system architecture", "asset": "figures/fig_1_architecture.jpg", "context": "section2_design.tex", "source_files": []},
+    {"id": "tsg-fig02", "source": "tsg", "number": 2, "title": "Numbered vertical workflow", "asset": "figures/fig2_group_distribution.pdf", "context": "section3_PQsecurity.tex", "source_files": ["figures/fig2_group_distribution.tex", "figures/figstyle.tex"]},
+    {"id": "tsg-fig03", "source": "tsg", "number": 3, "title": "Main path and delayed branch", "asset": "figures/fig_3_multistage.pdf", "context": "section3_PQsecurity.tex", "source_files": ["figures/fig_3_multistage.tex", "figures/figstyle.tex"]},
+    {"id": "jjcit-fig01", "source": "jjcit", "number": 1, "title": "Architecture with numbered processing cards", "asset": "figures/fdg_architecture.pdf", "context": "sections/methods.tex", "source_files": []},
+    {"id": "geothermal-fig01", "source": "geothermal", "number": 1, "title": "Resource-to-service boundary", "asset": "figures/system_boundary.pdf", "context": "manuscript.tex", "source_files": []},
+    {"id": "geothermal-fig02", "source": "geothermal", "number": 2, "title": "Six-panel integration taxonomy", "asset": "figures/architecture_taxonomy.pdf", "context": "manuscript.tex", "source_files": []},
+    {"id": "trace-fig02", "source": "trace", "number": 2, "title": "Multistream end-to-end workflow", "asset": "manuscript/figures/fig_ta_workflow.pdf", "context": "manuscript/main.tex", "source_files": []},
+    {"id": "trace-fig03", "source": "trace", "number": 3, "title": "Detailed computational architecture", "asset": "manuscript/figures/fig_ta_architecture.pdf", "context": "manuscript/main.tex", "source_files": []},
+    {"id": "supergrid-fig01", "source": "supergrid", "number": 1, "title": "Geographic corridor map", "asset": "figures/Fig1.pdf", "context": "paper/manuscript_energy_policy.tex", "source_files": []},
+    {"id": "gentp-fig01", "source": "gentp", "number": 1, "title": "Four-part framework overview (inline TikZ)", "inline_label": "fig:schematic", "compiled_pdf": "main.pdf", "caption_search": "Overview of the proposed framework", "context": "main.tex", "source_files": []},
+    {"id": "gentp-fig02", "source": "gentp", "number": 2, "title": "Network map of planning results", "asset": "figures/fig_map.pdf", "context": "main.tex", "source_files": []},
+    {"id": "gentp-fig03", "source": "gentp", "number": 3, "title": "Single-column transfer result plot", "asset": "figures/fig_transfer.pdf", "context": "main.tex", "source_files": []},
+    {"id": "wampac-fig01", "source": "wampac", "number": 1, "title": "Wide geographic backbone map", "asset": "figures/FMAP_geo.pdf", "context": "main.tex", "source_files": []},
+    {"id": "wampac-fig02", "source": "wampac", "number": 2, "title": "Stack, control loop, and backbone view (inline TikZ)", "inline_label": "fig:ga", "compiled_pdf": "main.pdf", "caption_search": "Experimental architecture: stack and", "context": "main.tex", "source_files": []}
+  ]
+}

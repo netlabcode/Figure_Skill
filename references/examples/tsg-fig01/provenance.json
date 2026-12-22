@@ -1,0 +1,22 @@
+{
+  "id": "tsg-fig01",
+  "source": "tsg",
+  "number": 1,
+  "title": "Physical system architecture",
+  "asset": "figures/fig_1_architecture.jpg",
+  "context": "section2_design.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\figures\\fig_1_architecture.jpg",
+  "sha256": "de1c1bb42daf1c758010bc7d76ed181fc85a545959a198b995474dbded44e663",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\section2_design.tex",
+  "context_sha256": "5df3f5868e42f782718706d68165da4eb1f9bd54622bf74c61453e0e6dc42c2f",
+  "source_copies": [],
+  "transparent_components": [],
+  "pixel_size": [
+    1172,
+    711
+  ],
+  "image_mode": "RGB",
+  "preview_renderer": "Pillow preview; original raster retained unchanged"
+}

@@ -1,0 +1,95 @@
+{
+  "source_repository": "https://github.com/c-narcissus/paper-framework-figure-studio-pro",
+  "commit": "77557418b4ca8c24fa8961206bf9b8f7f6d030e1",
+  "review_date": "2026-12-22",
+  "package_version": "v3.2.15f",
+  "package": {
+    "path": "paper-framework-figure-studio-pro-v3.2.15f-skill.zip",
+    "url": "https://github.com/c-narcissus/paper-framework-figure-studio-pro/blob/77557418b4ca8c24fa8961206bf9b8f7f6d030e1/paper-framework-figure-studio-pro-v3.2.15f-skill.zip",
+    "bytes": 12716594,
+    "sha256": "32fdda2d0fcd0a8b648f30eb02e0ed6d77f9373d2d78e32c69921b7205c854cc"
+  },
+  "attribution": "c-narcissus and paper-framework-figure-studio-pro contributors",
+  "license": {
+    "location_in_source": "LICENSE inside release skill ZIP; no root repository LICENSE found in the pinned tree",
+    "declared_name": "MIT No Attribution",
+    "copyright_as_shipped": "Copyright 2026 OpenAI",
+    "local_copy": "framework-studio-LICENSE.txt",
+    "sha256": "4f52c346a481cf5ad1ec9a114f1abafeef8a87930a6e1575d518d4888f6fff2b",
+    "note": "Recorded as supplied; not independent authorship verification or endorsement. Does not establish rights to separately sourced paper figures/icons."
+  },
+  "adaptation": "../framework-studio-english.md",
+  "reviewed_members": [
+    {
+      "archive_member": "SKILL.md",
+      "bytes": 64846,
+      "sha256": "574c4fff9598c35926561aae0a6d363027b6f678652c5b4ca20e1c18728cd9ae",
+      "review_scope": "Targeted review: workflow stages, terminal boundary, cross-stage semantic rules; heading inventory."
+    },
+    {
+      "archive_member": "LICENSE",
+      "bytes": 917,
+      "sha256": "4f52c346a481cf5ad1ec9a114f1abafeef8a87930a6e1575d518d4888f6fff2b",
+      "review_scope": "Complete license text; copied byte for byte."
+    },
+    {
+      "archive_member": "references/semantic-graph-prompt-contract-policy-v326.md",
+      "bytes": 15097,
+      "sha256": "fa90a62823e3260c92b88bbdc1ae06635e0b3cfa09995ee2030528485102a94c",
+      "review_scope": "Semantic graph and visual graph fields, label placement, ID and endpoint rules, prompt audit and handoff."
+    },
+    {
+      "archive_member": "references/no-false-relay-data-flow-policy-v3215d.md",
+      "bytes": 2992,
+      "sha256": "a1ac7b3cad177e06f2d4cb749815669cae440ec0f2bc568fd957079a07243559",
+      "review_scope": "Complete text."
+    },
+    {
+      "archive_member": "references/candidate-issue-ledger-and-caption-burden-policy-v324.md",
+      "bytes": 5477,
+      "sha256": "3535e73b95dc53dc7b4fe9fd250290741804ea3301c09c888f5e01fa445bad55",
+      "review_scope": "Complete text."
+    },
+    {
+      "archive_member": "references/figure-caption-symbiosis-policy-v314a.md",
+      "bytes": 6000,
+      "sha256": "f719faf85e6c4662ee71fe83b00ba574077e7bcbd1ef81dfc4c4ae7d70455e10",
+      "review_scope": "Complete text."
+    },
+    {
+      "archive_member": "references/routing-line-style-and-callout-abstraction-policy-v3215f.md",
+      "bytes": 7545,
+      "sha256": "522ab84876a3a409e58e3648c69d4142abfbe86f457182ad024a8bd994cd34ff",
+      "review_scope": "Complete text."
+    },
+    {
+      "archive_member": "references/layout-density-mainline-balance-policy-v3215f.md",
+      "bytes": 8273,
+      "sha256": "7dd2b7186f7b0ca55adfedddcf7581bd046956695f93c0f5fa0528ca35cdcea5",
+      "review_scope": "Targeted review: module/area budgets, hierarchy, context, whitespace repair, scope exceptions."
+    },
+    {
+      "archive_member": "references/first-round-diversity-matrix-policy.md",
+      "bytes": 18038,
+      "sha256": "c50d1ee17dfaa86315f45191277165099ce4f295072f50893c1ca9b046d8a652",
+      "review_scope": "Targeted review: strategy alternatives, four/two candidate convention, style and layout differences."
+    },
+    {
+      "archive_member": "references/preference-led-second-round-coverage-policy-v3215b.md",
+      "bytes": 3308,
+      "sha256": "4c451f1f267a413f2ad3a41700acd31eb6d8c6b106a0b23704fe747f5ee74be5",
+      "review_scope": "Complete text."
+    }
+  ],
+  "additional_review": "Repository README workflow overview read through GitHub; not a complete README translation.",
+  "scope": "Selective English guidance and an original local brief template. No upstream executable, agent settings, icons, or paper figures added to the operational skill.",
+  "local_departures": [
+    "No forced public-stage approvals or terminal S5 stop.",
+    "Editable TikZ/SVG and transparent PNG assembly preserved.",
+    "Flexible candidate counts and task-sized records.",
+    "Ambiguous required science remains an explicit issue.",
+    "Final QC gates retained; exploratory issues separated from final acceptance."
+  ],
+  "review_cache": "Removed from the skill package on 2026-12-22; re-clone the pinned revision above to re-review",
+  "validation_status": "Documentation review; no upstream scripts executed."
+}

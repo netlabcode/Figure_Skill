@@ -1,0 +1,27 @@
+{
+  "file": "C:\\Users\\Data\\09_Manuscripts_UI\\Figure_Skill\\assets\\hybrid-template\\illustrations\\server-racks.png",
+  "mode": "RGBA",
+  "pixel_size": [
+    1430,
+    1100
+  ],
+  "stored_transparency": true,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "transparent_pixel_fraction": 0.20210108073744437,
+  "partially_transparent_pixel_fraction": 0.7967552447552447,
+  "visible_bbox": [
+    0,
+    0,
+    1366,
+    1100
+  ],
+  "placed_canvas_width_mm": 30.0,
+  "effective_ppi": 1210.73,
+  "minimum_ppi": 350.0,
+  "failures": [],
+  "mechanical_result": "PASS",
+  "manual_review_required": "Inspect halos, fake checkerboards, clipping, object identity, and intended background"
+}

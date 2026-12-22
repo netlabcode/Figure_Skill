@@ -1,0 +1,48 @@
+{
+  "id": "supergrid-fig01",
+  "source": "supergrid",
+  "number": 1,
+  "title": "Geographic corridor map",
+  "asset": "figures/Fig1.pdf",
+  "context": "paper/manuscript_energy_policy.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_SuperGrid\\figures\\Fig1.pdf",
+  "sha256": "1db6c239f89dede62799e3b83af60938d6fff9cd9d2f114a8da83735fcd2eb15",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_SuperGrid\\paper\\manuscript_energy_policy.tex",
+  "context_sha256": "ed8eb772cfbdcebad75a6796fb0f8e56d7388c771c80b58feeb4a51d96b5189c",
+  "source_copies": [],
+  "transparent_components": [
+    {
+      "file": "component-xref-13.png",
+      "source_xref": 13,
+      "mask_xref": 61,
+      "pixel_size": [
+        3635,
+        2917
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "visible_bbox": [
+        0,
+        0,
+        3635,
+        2917
+      ],
+      "sha256": "d8893bac62c04e13a4475f26e8d5aaeeed56e7e515f63fb3b6864764d45d2cb5"
+    }
+  ],
+  "page_mm": [
+    312.625,
+    251.911
+  ],
+  "minimum_pdf_text_pt": 13.0,
+  "text_characters": 170,
+  "font_names": [
+    "DejaVuSans"
+  ],
+  "raster_image_count": 1,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

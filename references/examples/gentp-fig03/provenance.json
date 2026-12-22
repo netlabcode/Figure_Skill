@@ -1,0 +1,27 @@
+{
+  "id": "gentp-fig03",
+  "source": "gentp",
+  "number": 3,
+  "title": "Single-column transfer result plot",
+  "asset": "figures/fig_transfer.pdf",
+  "context": "main.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\figures\\fig_transfer.pdf",
+  "sha256": "645bef28278e59e6d37d2d85fb20bdea08c7e6df773b312ada2094a8d374f0a6",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.tex",
+  "context_sha256": "073018f9204bc4ec6c20f58142204386c0f5b5da30be990fb9d5fc22df56347a",
+  "source_copies": [],
+  "transparent_components": [],
+  "page_mm": [
+    84.713,
+    60.246
+  ],
+  "minimum_pdf_text_pt": 7.0,
+  "text_characters": 196,
+  "font_names": [
+    "DejaVuSans"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

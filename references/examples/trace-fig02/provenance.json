@@ -1,0 +1,35 @@
+{
+  "id": "trace-fig02",
+  "source": "trace",
+  "number": 2,
+  "title": "Multistream end-to-end workflow",
+  "asset": "manuscript/figures/fig_ta_workflow.pdf",
+  "context": "manuscript/main.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TRACE Fire TGRS\\2026-10-17_paper01_v09\\manuscript\\figures\\fig_ta_workflow.pdf",
+  "sha256": "c85ccab15809c820fd550b6465c29f9ec53ee78cad3c41cf20464a2887fb7fd1",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TRACE Fire TGRS\\2026-10-17_paper01_v09\\manuscript\\main.tex",
+  "context_sha256": "e5fed45abf78bd01b3f1006edf87b71b4647aa175468d8dbc77902526845cb70",
+  "source_copies": [],
+  "transparent_components": [],
+  "page_mm": [
+    174.999,
+    77.0
+  ],
+  "minimum_pdf_text_pt": 5.978,
+  "text_characters": 479,
+  "font_names": [
+    "LMMathExtension10-Regula",
+    "LMMathItalic6-Regular",
+    "LMMathItalic8-Regular",
+    "LMMathSymbols8-Regular",
+    "LMRoman6-Regular",
+    "LMRoman8-Regular",
+    "LMSans10-Bold",
+    "LMSans8-Oblique",
+    "LMSans8-Regular"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

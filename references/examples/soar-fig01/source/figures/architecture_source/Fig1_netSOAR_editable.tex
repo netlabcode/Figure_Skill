@@ -1,0 +1,198 @@
+% Approved Figure 1, installed 8 October 2026. Native TikZ labels, connectors, containers, and icons.
+% Figure uses one raster illustration, in assets/power_system.pdf.
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tikz,helvet,courier,graphicx,fix-cm}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{163248}
+\definecolor{slate}{HTML}{526575}
+\definecolor{blue}{HTML}{0877BA}
+\definecolor{teal}{HTML}{007F77}
+\definecolor{purple}{HTML}{665099}
+\definecolor{amber}{HTML}{AF600D}
+\definecolor{edge}{HTML}{BCCDD9}
+\definecolor{powerbg}{RGB}{254,246,233}
+\input{components/equipment.tex}
+\newcommand{\txt}[5][ink]{\node[anchor=base west,text=#1,font=\fontsize{#4bp}{#4bp}\selectfont] at (#2,#3) {#5};}
+\newcommand{\centertext}[5][ink]{\node[anchor=base,text=#1,font=\fontsize{#4bp}{#4bp}\selectfont] at (#2,#3) {#5};}
+\tikzset{flow/.style={draw=blue,line width=2.8bp,shorten <=3bp,shorten >=4bp,-{Latex[length=14bp,width=10bp]}},
+ gateflow/.style={flow,draw=amber},hold/.style={gateflow,dash pattern=on 8bp off 5bp},
+ panel/.style={draw=edge,fill=white,sharp corners,line width=1.5bp},
+ every node/.style={inner sep=0pt,outer sep=0pt}}
+\begin{document}
+\resizebox{7.16in}{!}{%
+\begin{tikzpicture}[x=1bp,y=-1bp]
+\path[use as bounding box] (0,0) rectangle (1600,900);
+\fill[white] (0,0) rectangle (1600,900);
+% Unified system boundary; human review is external to the automatic workflow.
+% Openings at connector ports prevent strokes crossing the group outline.
+\fill[blue!2] (540,10) rectangle (1584,745);
+\draw[draw=blue!35,line width=1.5bp]
+ (540,434)--(540,10)--(1584,10)--(1584,745)--(1488.5,745)
+ (540,446)--(540,457)
+ (540,469)--(540,745)--(713,745)
+ (725,745)--(1214,745)
+ (1226,745)--(1424,745)
+ (1436,745)--(1476.5,745);
+\centertext[ink]{1120}{47}{28}{\bfseries netSOAR}
+
+% The figure title belongs in the manuscript caption, not inside the artwork.
+
+% ---- Infrastructure: separate operational-service and security views ----
+\draw[panel,fill=blue!4] (36,10) rectangle (516,229);
+\txt[blue]{60}{51}{29}{\bfseries Control center}
+\MonitorIcon{70}{94}{0.80}
+\HumanOperatorIcon{183}{135}{0.70}
+\txt{224}{130}{25}{\itshape HMI / SCADA}
+\txt[slate]{224}{171}{20}{Operator services}
+
+% Port openings for supervisory, monitoring and installation connections.
+\fill[teal!3] (36,271) rectangle (516,635);
+\draw[draw=edge,line width=1.5bp]
+ (484,271)--(36,271)--(36,635)--(516,635)--(516,469)
+ (496,271)--(516,271)--(516,434)
+ (516,446)--(516,457);
+\txt[teal]{60}{313}{29}{\bfseries Digital substation}
+% Draw the complete gateway connection after the panel fill. It avoids the title.
+\draw[flow,{Latex[length=14bp,width=10bp]}-{Latex[length=14bp,width=10bp]}] (490,229)--(490,330)--(267,330)--(267,352);
+\txt[blue]{342}{256}{22}{IEC-104}
+% Actual hardware icons are reusable vector objects from equipment.tex.
+\SwitchIcon{205}{352}{0.72}
+\txt{355}{383}{24}{\itshape Gateway}
+\draw[blue,line width=2bp] (267,391)--(267,424);
+\SwitchIcon{164}{424}{1.18}
+\txt{60}{413}{22}{\itshape SDN switches}
+% Separate network branches for the vPAC server, three IEDs, and merging unit.
+\draw[blue,line width=2bp] (220,488)--(220,503)--(113,503)--(113,527);
+\draw[blue,line width=2bp] (282,488)--(282,515);
+\draw[blue,line width=2bp] (228,515)--(336,515);
+\foreach \x in {228,282,336}{\draw[blue,line width=2bp] (\x,515)--(\x,527);}
+\draw[blue,line width=2bp] (330,488)--(330,503)--(440,503)--(440,555);
+\ServerIcon{94}{527}{0.50}
+\RelayIcon{206}{527}{0.50}
+\RelayIcon{260}{527}{0.50}
+\RelayIcon{314}{527}{0.50}
+\SwitchIcon{396}{555}{0.50}
+\centertext{113}{613}{22}{\itshape vPAC server}
+\centertext{282}{613}{22}{\itshape IEDs}
+\centertext{440}{613}{22}{\itshape Merging unit}
+\txt[teal]{60}{368}{22}{GOOSE, SV}
+
+\draw[panel,fill=amber!3] (36,669) rectangle (516,876);
+\txt[amber]{60}{710}{29}{\bfseries Power system}
+\fill[powerbg] (60,724) rectangle (492,863);
+\node[anchor=north west] at (60,724) {\includegraphics[width=432bp]{assets/power_system.pdf}};
+% Physical interface between primary equipment and the digital substation.
+\draw[slate,line width=2.8bp] (276,635)--(276,669);
+\txt[slate]{290}{659}{20}{Measurements / trips}
+
+% ---- Three-stage assessment and proposal workflow ----
+\foreach \x/\col in {564/blue,910/teal,1256/purple}{
+ \draw[panel,fill=\col!3] (\x,75) rectangle +(310,310);
+ \fill[\col!10] (\x+1,76) rectangle +(308,64);
+}
+\txt[blue]{590}{119}{29}{\bfseries 1\quad Detect}
+\txt[teal]{936}{119}{29}{\bfseries 2\quad Assess}
+\txt[purple]{1282}{119}{29}{\bfseries 3\quad Propose}
+\MonitorIcon{590}{158}{0.45}
+\txt[blue]{665}{192}{25}{\bfseries\itshape AgentVec}
+\txt[blue]{665}{216}{18}{GOOSE detector}
+\txt{590}{240}{18.5}{Payload encoder (Mamba)}
+\txt{590}{268}{18.5}{Temporal patterns (BiGRU)}
+\txt{590}{296}{18.5}{Fuse views + XGBoost}
+\txt{590}{324}{18.5}{Validation-fixed threshold}
+\txt[blue]{590}{357}{21}{\bfseries Candidate incidents}
+\ServerIcon{936}{158}{0.40}
+\DatabaseIcon{975}{171}{0.37}
+\txt[teal]{1014}{186}{24}{\bfseries\itshape Local SIEM}
+\txt{1014}{214}{18.5}{Local LLM assessment}
+\txt{936}{246}{18.5}{Retrieve ATT\&CK / CVE}
+\txt{936}{274}{18.5}{\texttt{map}; \texttt{correlate} physical state}
+\txt{936}{302}{18.5}{\texttt{validate} identifiers}
+\txt[teal]{936}{330}{18.5}{Advisory assessment}
+\txt[teal]{936}{357}{21}{\bfseries Cyber incident identified?}
+\PolicyIcon{1282}{158}{0.50}
+\txt[purple]{1337}{192}{24}{\bfseries\itshape Fixed policy}
+\txt{1282}{240}{18.5}{Protocol + assessed severity}
+\txt{1282}{268}{18.5}{Event endpoints + selectors}
+\txt{1282}{296}{18.5}{\texttt{map} to allowlisted response}
+\txt{1282}{324}{18.5}{LLM advice is not executable}
+\txt[purple]{1282}{357}{21}{\bfseries Candidate action}
+\draw[flow] (874,246)--(910,246);
+\draw[flow] (1220,350)--(1256,350);
+\centertext[teal]{1238}{333}{18}{Yes}
+
+% Explicit terminal outcome when correlation does not identify a cyber incident.
+\draw[panel,draw=teal!45,fill=teal!3] (938,414) rectangle (1192,455);
+\draw[flow,draw=teal] (1065,385)--(1065,414);
+\txt[teal]{1080}{405}{18}{No}
+\centertext[teal]{1065}{441}{18.5}{Log only; no mitigation}
+
+% Independent routes: observation is dashed; installation is solid.
+\draw[draw=blue,line width=2.8bp,dash pattern=on 8bp off 5bp] (376,440)--(550,440)--(550,35)--(720,35);
+\draw[flow] (720,35)--(720,75);
+\txt[blue]{740}{60}{22}{Monitored traffic}
+
+% Only cyber-incident proposals enter abstract verification.
+\draw[flow] (1410,385)--(1410,465)--(719,465)--(719,503);
+\txt[blue]{1426}{433}{18.5}{Candidate}
+\txt[blue]{1426}{459}{18.5}{action}
+\centertext[amber]{1090}{493}{23}{\bfseries Two-stage authorization}
+
+\draw[panel,draw=amber!55,fill=amber!4] (564,503) rectangle (874,733);
+\draw[panel,fill=slate!5] (906,557) rectangle (1041,704);
+\draw[panel,draw=amber!55,fill=amber!4] (1073,503) rectangle (1367,733);
+\draw[panel,draw=blue!50,fill=blue!4] (1399,503) rectangle (1566,733);
+\txt[amber]{589}{536}{21}{\bfseries GATE 1}
+\txt{589}{570}{25}{\bfseries Verify action}
+\txt{589}{598}{18.5}{Protection + operator paths}
+\txt{589}{621}{18}{State, redundancy + bindings}
+\txt{589}{644}{18}{\texttt{allow} / \texttt{downgrade} / \texttt{escalate}}
+\txt{589}{667}{18.5}{Narrow once $\rightarrow$ reverify}
+\txt{589}{690}{18}{\texttt{allow} + no approval needed}
+\txt[slate]{589}{714}{18}{Log action, state + predicates}
+\centertext{973.5}{589}{23}{\bfseries Compile}
+\centertext{973.5}{622}{18.5}{OpenFlow}
+\centertext{973.5}{648}{18.5}{selectors}
+\centertext{973.5}{684}{18.5}{Parse rule}
+\txt[amber]{1097}{536}{21}{\bfseries GATE 2}
+\txt{1097}{570}{25}{\bfseries Admit rule}
+\txt{1097}{594}{18}{GOOSE/SV: type + source MAC}
+\txt{1097}{613}{17}{MAC outside publisher registry}
+\txt{1097}{632}{17}{OR trusted unpermitted ingress}
+\txt{1097}{651}{17}{Current, complete port bindings}
+\txt{1097}{670}{17}{IEC-104: TCP, gateway + port}
+\txt{1097}{689}{17}{Source IP outside operator set}
+\txt[amber]{1097}{714}{18.5}{Admit or \texttt{escalate}}
+\centertext[blue]{1482.5}{542}{24}{\bfseries\itshape SDN}
+\centertext[blue]{1482.5}{574}{24}{\bfseries\itshape controller}
+\ServerIcon{1465}{594}{0.36}
+\centertext{1482.5}{664}{18.5}{Install drop}
+\centertext{1482.5}{689}{18.5}{Inspect result}
+\centertext{1482.5}{714}{18.5}{Log outcome}
+\draw[gateflow] (874,635)--(906,635);
+\draw[gateflow] (1041,635)--(1073,635);
+\draw[gateflow] (1367,635)--(1399,635);
+
+% Escalate if not allowed, approval is needed, or concrete admission fails.
+% Dashed paths request review; the solid operator path denotes manual control.
+\draw[hold] (719,733)--(719,816)--(880,816);
+\draw[hold] (1220,733)--(1220,783);
+\draw[panel,draw=amber!55,fill=amber!4] (880,783) rectangle (1367,849);
+\HumanOperatorIcon{897}{794}{0.48}
+\MonitorIcon{932}{804}{0.24}
+\txt[amber]{980}{811}{24}{\bfseries Operator review}
+\txt{980}{836}{18}{Escalated / high-impact; no auto-install}
+
+% Direct operator control enters a separate port on the controller's lower edge.
+% Keep this path clear of the blue automatic-installation route and group border.
+\draw[gateflow] (1367,816)--(1430,816)--(1430,733);
+
+% Automatically admitted rules enter the installation path.
+\draw[flow] (1482.5,733)--(1482.5,863)--(532,863)--(532,463)--(376,463);
+\centertext[blue]{714}{851}{18.5}{Install admitted drop rule}
+\centertext[slate]{1065}{889}{21}{Protection execution remains outside security analysis}
+\end{tikzpicture}%
+}
+\end{document}

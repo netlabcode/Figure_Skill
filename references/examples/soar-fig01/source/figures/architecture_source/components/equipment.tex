@@ -1,0 +1,76 @@
+% Reusable native TikZ icons. All coordinates are local, with y increasing down.
+% Arguments: x, y, scale. Icons contain no raster pixels or baked-in labels.
+\newcommand{\HumanOperatorIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.7bp]
+\filldraw[fill=slate!20,draw=slate] (22,13) circle (11bp);
+\filldraw[fill=slate!14,draw=slate]
+ (3,67)--(3,45) .. controls (3,33) and (10,29) .. (22,29)
+ .. controls (34,29) and (41,33) .. (41,45)--(41,67)--cycle;
+\draw[slate] (12,47)--(12,67) (32,47)--(32,67);
+\draw[slate!70] (17,30)--(22,39)--(27,30);
+\end{scope}}
+
+\newcommand{\ServerIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.5bp]
+\filldraw[fill=slate!20,draw=slate] (0,14)--(15,0)--(77,0)--(62,14)--cycle;
+\filldraw[fill=slate!40,draw=slate] (62,14)--(77,0)--(77,101)--(62,115)--cycle;
+\filldraw[fill=slate!8,draw=slate,sharp corners] (0,14) rectangle (62,115);
+\foreach \y in {24,41,58,75}{
+ \filldraw[fill=white,draw=slate!60] (8,\y) rectangle +(46,11);
+ \fill[teal] (47,\y+5.5) circle (1.7bp);
+ \draw[slate!50] (13,\y+4)--(36,\y+4);
+}
+\foreach \x in {10,16,...,46}{\draw[slate!60] (\x,99)--(\x,108);}
+\end{scope}}
+
+\newcommand{\SwitchIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.5bp]
+\filldraw[fill=slate!13,draw=slate] (0,17)--(18,0)--(178,0)--(160,17)--cycle;
+\filldraw[fill=slate!32,draw=slate] (160,17)--(178,0)--(178,37)--(160,54)--cycle;
+\filldraw[fill=white,draw=slate] (0,17) rectangle (160,54);
+\foreach \x in {14,30,...,142}{
+ \filldraw[fill=slate!75,draw=slate] (\x,29) rectangle +(10,13);
+ \fill[teal] (\x+2,25) circle (1.3bp);
+}
+\end{scope}}
+
+\newcommand{\RelayIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.5bp]
+\filldraw[fill=slate!20,draw=slate] (0,13)--(13,0)--(87,0)--(74,13)--cycle;
+\filldraw[fill=slate!40,draw=slate] (74,13)--(87,0)--(87,100)--(74,113)--cycle;
+\filldraw[fill=white,draw=slate] (0,13) rectangle (74,113);
+\filldraw[fill=blue!10,draw=slate!70] (9,25) rectangle (63,62);
+\draw[blue,line width=2bp] (15,49)--(23,49)--(27,37)--(33,56)--(38,42)--(47,49)--(56,49);
+\foreach \y in {73,86}{\foreach \x in {15,29,43,57}{\fill[slate!65] (\x,\y) circle (2.6bp);}}
+\fill[teal] (15,102) circle (2.5bp);
+\draw[slate!65] (27,102)--(60,102);
+\end{scope}}
+
+\newcommand{\MonitorIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.6bp]
+\filldraw[fill=slate!10,draw=slate,sharp corners] (0,0) rectangle (126,78);
+\fill[white] (7,7) rectangle (119,67);
+\draw[slate] (55,78)--(55,95)--(35,101)--(91,101)--(71,95)--(71,78);
+\draw[blue,line width=2.3bp] (15,48)--(28,48)--(33,33)--(43,57)--(52,27)--(59,45)--(73,45);
+\foreach \y in {20,34,48}{\draw[slate!40,line width=3bp] (84,\y)--(109,\y);}
+\fill[teal] (63,72) circle (1.6bp);
+\end{scope}}
+
+\newcommand{\DatabaseIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.6bp]
+\fill[teal!8] (0,12) rectangle (62,80);
+\filldraw[fill=teal!8,draw=teal] (31,80) ellipse (31bp and 12bp);
+\draw[teal] (0,12)--(0,80) (62,12)--(62,80);
+\foreach \y in {35,58}{\draw[teal] (31,\y) ellipse (31bp and 12bp);}
+\filldraw[fill=white,draw=teal] (31,12) ellipse (31bp and 12bp);
+\end{scope}}
+
+\newcommand{\PolicyIcon}[3]{%
+\begin{scope}[shift={(#1,#2)},scale=#3,line width=1.6bp]
+\filldraw[fill=white,draw=purple] (0,0)--(55,0)--(73,18)--(73,99)--(0,99)--cycle;
+\draw[purple] (55,0)--(55,18)--(73,18);
+\foreach \y in {35,56,77}{
+ \draw[teal,line width=2.4bp] (10,\y)--(15,\y+5)--(23,\y-6);
+ \draw[purple!60,line width=2bp] (32,\y)--(61,\y);
+}
+\end{scope}}

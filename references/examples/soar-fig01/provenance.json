@@ -1,0 +1,59 @@
+{
+  "id": "soar-fig01",
+  "source": "soar",
+  "number": 1,
+  "title": "Equipment and operational workflow",
+  "asset": "figures/fig_graphical_abstract.pdf",
+  "context": "fig_architecture.tex",
+  "source_files": [
+    "figures/architecture_source/Fig1_netSOAR_editable.tex",
+    "figures/architecture_source/components/equipment.tex",
+    "figures/architecture_source/assets/power_system.pdf",
+    "figures/architecture_source/assets/power_system.tex",
+    "figures/architecture_source/assets/approved_reference.png"
+  ],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - SOAR\\Manuscript_Revision3_20261011\\figures\\fig_graphical_abstract.pdf",
+  "sha256": "baa5b94c1fa6528445a0f002c75330580843b17d66cfcc3373d8406e2da2b9a1",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - SOAR\\Manuscript_Revision3_20261011\\fig_architecture.tex",
+  "context_sha256": "2f84e8f426dc982be48cb66f4e1598fd83a2d60ef75a8557f1f1836fb0dc6222",
+  "source_copies": [
+    {
+      "path": "source/figures/architecture_source/Fig1_netSOAR_editable.tex",
+      "sha256": "c7a825f24a3d1d837811eccaa20724214b89f443cc937b4bdf2ea049387b51f2"
+    },
+    {
+      "path": "source/figures/architecture_source/components/equipment.tex",
+      "sha256": "83d603810316380db17a5b50b8bc6f35417ef9bbe20ca45c1f9ff9383a54e18c"
+    },
+    {
+      "path": "source/figures/architecture_source/assets/power_system.pdf",
+      "sha256": "1943ca273f33113b1a9bf6a04676ac4df807e072506ea3d23422f73f293774e3"
+    },
+    {
+      "path": "source/figures/architecture_source/assets/power_system.tex",
+      "sha256": "5d02603053e8879567f1682302525cf0a4b5123433b7c3ebdf47aa12b1e528e2"
+    },
+    {
+      "path": "source/figures/architecture_source/assets/approved_reference.png",
+      "sha256": "4e0308f6f619233e622bd9c30df60c530c4b0477d900d7448bb9f11546cf8d9b"
+    }
+  ],
+  "transparent_components": [],
+  "page_mm": [
+    181.864,
+    102.299
+  ],
+  "minimum_pdf_text_pt": 5.477,
+  "text_characters": 1368,
+  "font_names": [
+    "CMSY10",
+    "NimbusMonL-Regu",
+    "NimbusSanL-Bold",
+    "NimbusSanL-BoldItal",
+    "NimbusSanL-Regu",
+    "NimbusSanL-ReguItal"
+  ],
+  "raster_image_count": 1,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

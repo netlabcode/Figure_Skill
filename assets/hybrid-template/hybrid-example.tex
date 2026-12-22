@@ -1,0 +1,63 @@
+% Teaching example: native vector structure + recovered transparent PNG assets.
+% Build from this directory (no shell escape, no network):
+%   latexmk -pdf hybrid-example.tex        or   pdflatex hybrid-example.tex
+% Check:  python ../../scripts/check_pdf_figure.py hybrid-example.pdf --width-mm 180
+% Overleaf: upload this folder (hybrid-example.tex + illustrations/) and set this file as main.
+% Illustrative only: this does not represent a measured or deployed system.
+\documentclass[border=2mm]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{193549}
+\definecolor{energy}{HTML}{0072B2}
+\definecolor{telemetry}{HTML}{007F77}
+\definecolor{edge}{HTML}{A9BFCC}
+\tikzset{
+  stage/.style={draw=edge,fill=blue!3,minimum width=48mm,
+    minimum height=42mm,inner sep=0pt,outer sep=0pt,line width=.6pt},
+  image/.style={inner sep=0pt,outer sep=0pt},
+  heading/.style={font=\sffamily\bfseries\fontsize{10}{12}\selectfont,text=ink},
+  detail/.style={font=\sffamily\fontsize{9}{11}\selectfont,text=ink,align=center},
+  energyflow/.style={draw=energy,line width=.8pt,-{Latex[length=2mm,width=1.4mm]}},
+  observation/.style={draw=telemetry,dashed,line width=.65pt,-{Latex[length=2mm,width=1.4mm]}}
+}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box] (0,0) rectangle (176,78);
+  % Pale fills intentionally make a white rectangular image background visible.
+  \node[stage] (plant-stage) at (27,51) {};
+  \node[stage,minimum width=34mm,fill=energy!5] (interface) at (88,51) {};
+  \node[stage,fill=telemetry!4] (compute-stage) at (149,51) {};
+  \node[heading] at (27,66) {Energy conversion};
+  \node[heading] at (88,66) {Interface};
+  \node[heading] at (149,66) {Computing service};
+
+  \node[image] (plant) at (27,49)
+    {\includegraphics[width=40mm]{illustrations/plant.png}};
+  \node[image] (racks) at (149,49)
+    {\includegraphics[width=30mm]{illustrations/server-racks.png}};
+  \node[detail] at (27,35) {Illustrative plant};
+  \node[detail] at (88,51) {Metering\\and delivery};
+  \node[detail] at (149,35) {IT and auxiliaries};
+
+  % These are semantic service arrows, anchored to stages rather than pipes.
+  \draw[energyflow] (plant-stage.east) -- (interface.west)
+    node[midway,above=1.5mm,detail] {Energy};
+  \draw[energyflow] (interface.east) -- (compute-stage.west)
+    node[midway,above=1.5mm,detail] {Energy};
+
+  \node[draw=telemetry!60,fill=telemetry!4,line width=.6pt,
+    minimum width=59mm,minimum height=11mm,detail,outer sep=0pt] (monitor) at (88,15)
+    {Monitoring and reporting};
+  \draw[observation] (plant-stage.south) |- (monitor.west);
+  \draw[observation] (compute-stage.south) |- (monitor.east);
+
+  % Native legend: color is supplemented by solid/dashed line style.
+  \draw[energyflow] (24,3) -- (35,3);
+  \node[detail,anchor=west] at (37,3) {Energy delivery};
+  \draw[observation] (100,3) -- (111,3);
+  \node[detail,anchor=west] at (113,3) {Telemetry};
+\end{tikzpicture}
+\end{document}

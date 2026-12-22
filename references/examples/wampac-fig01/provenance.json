@@ -1,0 +1,28 @@
+{
+  "id": "wampac-fig01",
+  "source": "wampac",
+  "number": 1,
+  "title": "Wide geographic backbone map",
+  "asset": "figures/FMAP_geo.pdf",
+  "context": "main.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\figures\\FMAP_geo.pdf",
+  "sha256": "10978879995d89a1cc81f9b2b63e47a99ad9e14c944d735ff38975135bbbad6c",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\main.tex",
+  "context_sha256": "37e647b8fa828084e6da6edaf11eca9bd2c5f107ef89d35d37bcff9c94cb3a45",
+  "source_copies": [],
+  "transparent_components": [],
+  "page_mm": [
+    141.291,
+    48.609
+  ],
+  "minimum_pdf_text_pt": 6.0,
+  "text_characters": 128,
+  "font_names": [
+    "STIXGeneral-Italic",
+    "STIXGeneral-Regular"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

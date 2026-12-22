@@ -1,0 +1,27 @@
+{
+  "id": "gentp-fig02",
+  "source": "gentp",
+  "number": 2,
+  "title": "Network map of planning results",
+  "asset": "figures/fig_map.pdf",
+  "context": "main.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\figures\\fig_map.pdf",
+  "sha256": "305f976d21d9a2cde9905bb26605b5cecae91ac67e5293525124311fa61dca24",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.tex",
+  "context_sha256": "073018f9204bc4ec6c20f58142204386c0f5b5da30be990fb9d5fc22df56347a",
+  "source_copies": [],
+  "transparent_components": [],
+  "page_mm": [
+    151.973,
+    110.548
+  ],
+  "minimum_pdf_text_pt": 4.2,
+  "text_characters": 842,
+  "font_names": [
+    "DejaVuSans"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

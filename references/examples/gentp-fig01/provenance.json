@@ -1,0 +1,57 @@
+{
+  "id": "gentp-fig01",
+  "source": "gentp",
+  "number": 1,
+  "title": "Four-part framework overview (inline TikZ)",
+  "inline_label": "fig:schematic",
+  "compiled_pdf": "main.pdf",
+  "caption_search": "Overview of the proposed framework",
+  "context": "main.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.pdf",
+  "sha256": "c4e7f0e25588bdde8ce41c9a535febfd6fd0fc7930852e62bb70e16bf3e35266",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.tex",
+  "context_sha256": "073018f9204bc4ec6c20f58142204386c0f5b5da30be990fb9d5fc22df56347a",
+  "source_copies": [
+    {
+      "path": "source/inline-figure.tex",
+      "sha256": "4d5c306742cb0f448bcee8283e03b43af00eba1cdd24919571add447f8acb3df",
+      "note": "TikZ block only; needs the manuscript preamble (colors, libraries)"
+    }
+  ],
+  "transparent_components": [],
+  "compiled_page": 3,
+  "crop_box_pt": [
+    48.82,
+    55.73,
+    563.19,
+    251.87
+  ],
+  "compiled_pdf_sha256": "b5f26790ac0ebd7ff2498fc683ae39ce8fc3649b14acbb96d1c66aa619991beb",
+  "construction": "inline TikZ in manuscript source",
+  "page_mm": [
+    181.461,
+    69.194
+  ],
+  "minimum_pdf_text_pt": 4.981,
+  "text_characters": 1261,
+  "font_names": [
+    "CMEX7",
+    "CMMI5",
+    "CMMI6",
+    "CMMI7",
+    "CMR5",
+    "CMR6",
+    "CMR7",
+    "CMSY5",
+    "CMSY6",
+    "CMSY7",
+    "MSBM7",
+    "NimbusRomNo9L-Regu",
+    "NimbusSanL-Bold",
+    "NimbusSanL-Regu"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

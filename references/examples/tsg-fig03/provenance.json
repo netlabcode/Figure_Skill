@@ -1,0 +1,45 @@
+{
+  "id": "tsg-fig03",
+  "source": "tsg",
+  "number": 3,
+  "title": "Main path and delayed branch",
+  "asset": "figures/fig_3_multistage.pdf",
+  "context": "section3_PQsecurity.tex",
+  "source_files": [
+    "figures/fig_3_multistage.tex",
+    "figures/figstyle.tex"
+  ],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\figures\\fig_3_multistage.pdf",
+  "sha256": "900b3694db5127386b37ccb21421cc091c2e46c7c2f20d7d795219580777279a",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\section3_PQsecurity.tex",
+  "context_sha256": "edd2f6b3bca03c86afa986588436bcabee1488fab6eb147e9f976518d42bd044",
+  "source_copies": [
+    {
+      "path": "source/figures/fig_3_multistage.tex",
+      "sha256": "76c883633b49fca0f384ebcfff78562d66728349b218169dabd4f3eec44cc0cd"
+    },
+    {
+      "path": "source/figures/figstyle.tex",
+      "sha256": "6de2a966dab038169f3a8151ada7088e51d8aab85fc1d2a4692fc4ad4ea0bb4f"
+    }
+  ],
+  "transparent_components": [],
+  "page_mm": [
+    88.095,
+    132.394
+  ],
+  "minimum_pdf_text_pt": 4.981,
+  "text_characters": 525,
+  "font_names": [
+    "CMMI5",
+    "CMMI7",
+    "CMMI8",
+    "CMR7",
+    "CMSS8",
+    "CMSSBX10",
+    "CMSY5"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

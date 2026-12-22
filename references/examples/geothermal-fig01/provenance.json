@@ -1,0 +1,69 @@
+{
+  "id": "geothermal-fig01",
+  "source": "geothermal",
+  "number": 1,
+  "title": "Resource-to-service boundary",
+  "asset": "figures/system_boundary.pdf",
+  "context": "manuscript.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 Green Data Center\\Geothermal_IEEE_Access_Draft_v2\\figures\\system_boundary.pdf",
+  "sha256": "489716050fc8911c716bd65a8e873e57bb002bbee2af16333ab49d1d402f815b",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 Green Data Center\\Geothermal_IEEE_Access_Draft_v2\\manuscript.tex",
+  "context_sha256": "ce7d8be60fd1ace12d078460c2f504a0f48b95890f444de443929e6e829b506e",
+  "source_copies": [],
+  "transparent_components": [
+    {
+      "file": "component-xref-10.png",
+      "source_xref": 10,
+      "mask_xref": 9,
+      "pixel_size": [
+        1774,
+        887
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "visible_bbox": [
+        0,
+        0,
+        1774,
+        887
+      ],
+      "sha256": "a0643d94377d0679ad331ec29a9bc7f73b6d4fdfc965acacd1dfc4ee33edee0f"
+    },
+    {
+      "file": "component-xref-12.png",
+      "source_xref": 12,
+      "mask_xref": 11,
+      "pixel_size": [
+        1430,
+        1100
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "visible_bbox": [
+        0,
+        0,
+        1366,
+        1100
+      ],
+      "sha256": "efd4dfe56aaa84afe21486203bd104917161744293d4298de60b3c14dbfae48d"
+    }
+  ],
+  "page_mm": [
+    179.998,
+    94.001
+  ],
+  "minimum_pdf_text_pt": 7.771,
+  "text_characters": 426,
+  "font_names": [
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPSMT"
+  ],
+  "raster_image_count": 2,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

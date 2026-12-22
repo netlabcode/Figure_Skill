@@ -1,0 +1,100 @@
+% figstyle.tex -- house TikZ style for manuscript diagrams (create-latex-figures skill)
+%
+% Derived from the TSG Fig. 2/3 style (references/examples/tsg-fig02/source/figures/figstyle.tex)
+% and the GenTP/WAMPAC inline figures, with text sizes raised so that labels stay readable
+% at final placement size. These are local conventions, not publisher rules.
+%
+% Usage: \input{figstyle.tex} once in the preamble (manuscript or standalone figure).
+% Design the picture at its FINAL size: \begin{tikzpicture}[x=1mm,y=1mm] and never scale
+% the finished picture with \resizebox or width=... on a different-size export.
+%
+% Text ladder at final size (do not go below \figsmall for ordinary labels):
+%   \figtitle  9 pt bold   group / panel headings
+%   \figbody   9 pt        node text
+%   \figsmall  8 pt        edge labels, secondary detail
+%   \figtiny   7 pt        last resort: scale bars, data credits; never core content
+%
+% Line language (one meaning per style, keep it consistent across a figure set):
+%   arr       solid + arrow      data / control / physical flow
+%   feedback  dashed + arrow     feedback, retry, upstream edge
+%   assoc     dotted, no arrow   association, optional or weak relation
+%   callout   thin grey, no arrow  annotation leader to a component
+%   emph      thick              the one focal path, used sparingly
+
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,shapes.geometric,shapes.misc}
+
+% ---- Okabe-Ito colour-blind-safe palette ------------------------------------------
+\definecolor{oiOrange}{HTML}{E69F00}
+\definecolor{oiSkyBlue}{HTML}{56B4E9}
+\definecolor{oiBluishGreen}{HTML}{009E73}
+\definecolor{oiYellow}{HTML}{F0E442}
+\definecolor{oiBlue}{HTML}{0072B2}
+\definecolor{oiVermillion}{HTML}{D55E00}
+\definecolor{oiReddishPurple}{HTML}{CC79A7}
+\definecolor{oiGrey}{HTML}{999999}
+\definecolor{figInk}{HTML}{1F2933}
+% Lower-case aliases used in several manuscripts; existing definitions are kept.
+\providecolor{oiblue}{HTML}{0072B2}
+\providecolor{oiorange}{HTML}{E69F00}
+\providecolor{oigreen}{HTML}{009E73}
+\providecolor{oivermil}{HTML}{D55E00}
+\providecolor{oisky}{HTML}{56B4E9}
+\providecolor{oipurple}{HTML}{CC79A7}
+\providecolor{oigrey}{HTML}{999999}
+
+% ---- Text ladder ------------------------------------------------------------------
+\providecommand{\figtitle}{\sffamily\bfseries\fontsize{9}{10.8}\selectfont}
+\providecommand{\figbody}{\sffamily\fontsize{9}{10.8}\selectfont}
+\providecommand{\figsmall}{\sffamily\fontsize{8}{9.6}\selectfont}
+\providecommand{\figtiny}{\sffamily\fontsize{7}{8.4}\selectfont}
+
+% ---- Base picture settings (2 mm grid) --------------------------------------------
+\tikzset{
+  every picture/.append style={line width=0.5pt, >={Latex[length=1.8mm,width=1.3mm]}},
+  every node/.append style={font=\figbody, text=figInk},
+  node distance=6mm and 8mm,
+}
+
+% ---- Component styles: one style per semantic class -------------------------------
+\tikzset{
+  box/.style={draw=figInk!70, rectangle, rounded corners=1pt, minimum height=7mm,
+    inner sep=1.6mm, align=center, line width=0.5pt},
+  card/.style={box, text width=#1, minimum height=9mm},   % fixed-width step card
+  card/.default=30mm,
+  decision/.style={draw=figInk!70, diamond, aspect=2, inner sep=0.6mm, align=center,
+    line width=0.5pt},
+  term/.style={draw=figInk!70, rounded rectangle, minimum height=7mm, inner sep=1.6mm,
+    line width=0.5pt},
+  data/.style={draw=figInk!70, trapezium, trapezium left angle=72,
+    trapezium right angle=108, inner sep=1.4mm, align=center, line width=0.5pt},
+  stepnum/.style={circle, draw=figInk!70, fill=white, inner sep=0.5pt,
+    minimum size=3.6mm, font=\figsmall\bfseries},
+  groupbox/.style={draw=black!40, dashed, rounded corners=2pt, inner sep=2.5mm,
+    line width=0.4pt},
+  band/.style={draw=black!35, rounded corners=1.2mm, inner sep=2.5mm, line width=0.5pt},
+  grouplabel/.style={font=\figtitle, anchor=south west, inner sep=0.6mm},
+  panellabel/.style={font=\figtitle, anchor=north west, inner sep=0pt},  % (a), (b), ...
+  image/.style={inner sep=0pt, outer sep=0pt},          % \includegraphics in a node
+}
+
+% ---- Connector styles --------------------------------------------------------------
+\tikzset{
+  arr/.style={->, line width=0.5pt, draw=figInk},
+  feedback/.style={->, line width=0.5pt, dashed, draw=oiVermillion},
+  assoc/.style={line width=0.5pt, dash pattern=on 1pt off 1.6pt, draw=black!60},
+  callout/.style={line width=0.35pt, draw=black!50},
+  emph/.style={line width=1pt},
+  muted/.style={draw=black!45, text=black!55},
+  lbl/.style={font=\figsmall, inner sep=0.8mm, fill=white, fill opacity=0.9,
+    text opacity=1},                    % edge label; place with above=1.2mm etc.
+}
+
+% ---- Semantic fills: pale tint + darker stroke --------------------------------------
+\tikzset{
+  fillA/.style={fill=oiSkyBlue!20, draw=oiBlue!70!black},
+  fillB/.style={fill=oiOrange!22, draw=oiOrange!60!black},
+  fillC/.style={fill=oiBluishGreen!18, draw=oiBluishGreen!60!black},
+  fillD/.style={fill=oiReddishPurple!16, draw=oiReddishPurple!60!black},
+  fillN/.style={fill=black!5, draw=black!50},          % neutral / context
+}

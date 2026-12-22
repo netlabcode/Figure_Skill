@@ -1,0 +1,18 @@
+# LaTeX build artefacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.tmp.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# Local scratch and review output
+tmp/
+review/
+.DS_Store
+Thumbs.db

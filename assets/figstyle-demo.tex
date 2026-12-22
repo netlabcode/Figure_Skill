@@ -1,0 +1,34 @@
+% figstyle-demo.tex -- single-column (88.9 mm) starter diagram using figstyle.tex.
+% Illustrative structure only; replace every node with the actual method.
+% Build:  latexmk -pdf figstyle-demo.tex   (or: pdflatex figstyle-demo.tex)
+% Check:  python ../scripts/check_pdf_figure.py figstyle-demo.pdf --placement single
+\documentclass[border=0.5mm]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{figstyle.tex}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm]
+  % Bounding box fixed to the single-column width so the PDF is placed at 100 %.
+  \path[use as bounding box] (0,-1) rectangle (87.9,52);
+
+  \node[data, fillN, text width=12mm] (in) at (12.5,40) {Input\\records};
+  \node[card=24mm, fillA] (pre) at (44,40) {Feature\\extraction};
+  \node[stepnum] at (pre.north west) {1};
+  \node[card=24mm, fillB] (model) at (44,20) {Model\\inference};
+  \node[stepnum] at (model.north west) {2};
+  \node[decision, fillN] (ok) at (78,20) {Valid?};
+  \node[term, fillC] (out) at (78,4) {Report};
+
+  \draw[arr] (in) -- (pre);
+  \draw[arr] (pre) -- (model);
+  \draw[arr] (model) -- (ok);
+  \draw[arr] (ok) -- node[lbl, right=0.5mm] {yes} (out);
+  \draw[feedback] (ok.north) |- node[lbl, pos=0.3, left=0.4mm, align=right] {no:\\retune} (pre.east);
+
+  \begin{scope}[on background layer]
+    \node[groupbox, fit=(pre)(model), inner xsep=4mm, inner ysep=3.5mm] (core) {};
+  \end{scope}
+  \node[grouplabel] at (core.north west) {Processing core};
+\end{tikzpicture}
+\end{document}

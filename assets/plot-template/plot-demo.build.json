@@ -1,0 +1,70 @@
+{
+  "output_pdf": "assets\\plot-template\\plot-demo.pdf",
+  "preview_png": "assets\\plot-template\\plot-demo.png",
+  "input": "synthetic demo data (not research results)",
+  "input_sha256": null,
+  "size_mm": [
+    88.9,
+    58
+  ],
+  "error_definition": "mean; whiskers span min-max",
+  "n_units_per_bar": [
+    3
+  ],
+  "cells": [
+    {
+      "group": "Case 1",
+      "series": "Method A",
+      "n_units": 3,
+      "mean": 67.39999999999999,
+      "error_low": 4.699999999999989,
+      "error_high": 5.800000000000011
+    },
+    {
+      "group": "Case 2",
+      "series": "Method A",
+      "n_units": 3,
+      "mean": 77.36666666666667,
+      "error_low": 4.166666666666671,
+      "error_high": 7.833333333333329
+    },
+    {
+      "group": "Case 3",
+      "series": "Method A",
+      "n_units": 3,
+      "mean": 172.79999999999998,
+      "error_low": 17.599999999999994,
+      "error_high": 19.400000000000006
+    },
+    {
+      "group": "Case 1",
+      "series": "Method B",
+      "n_units": 3,
+      "mean": 119.36666666666667,
+      "error_low": 9.566666666666677,
+      "error_high": 8.033333333333331
+    },
+    {
+      "group": "Case 2",
+      "series": "Method B",
+      "n_units": 3,
+      "mean": 139.16666666666666,
+      "error_low": 5.866666666666646,
+      "error_high": 10.833333333333343
+    },
+    {
+      "group": "Case 3",
+      "series": "Method B",
+      "n_units": 3,
+      "mean": 324.3666666666667,
+      "error_low": 35.56666666666666,
+      "error_high": 32.93333333333334
+    }
+  ],
+  "seed": 7,
+  "caption_hint": "Bars show mean; whiskers span min-max over n = 3 independent units.",
+  "python": "3.12.10",
+  "matplotlib": "3.11.2",
+  "style": "assets\\mplstyle\\manuscript.mplstyle",
+  "command": "python scripts/plot_template.py --demo"
+}

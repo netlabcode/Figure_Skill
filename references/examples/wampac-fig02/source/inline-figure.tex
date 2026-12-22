@@ -1,0 +1,101 @@
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[x=1mm, y=1mm, font=\sffamily\fontsize{6}{7.6}\selectfont,
+  blk/.style={draw=black!65, line width=0.5pt, rounded corners=1mm,
+    align=center, inner sep=3pt},
+  band/.style={blk, minimum width=102mm, anchor=south west},
+  small/.style={blk, fill=white, inner sep=4pt, minimum height=9mm},
+  bandtitle/.style={font=\sffamily\bfseries\fontsize{6.3}{7}\selectfont},
+  arr/.style={-{Stealth[length=1.8mm]}, line width=0.6pt},
+  urg/.style={arr, dashed, draw=oivermil},
+  stp/.style={circle, draw=black!70, fill=white, line width=0.4pt,
+    inner sep=0.5pt, font=\sffamily\fontsize{5.5}{6}\selectfont},
+  rtr/.style={circle, draw=black!60, fill=oiorange!85, line width=0.5pt,
+    inner sep=1.6pt},
+  hostb/.style={rectangle, draw=black!60, fill=oigreen!40,
+    line width=0.5pt, inner sep=2.2pt}]
+\node[band, fill=oiorange!22, minimum height=27mm] at (0,35) {};
+\node[bandtitle] at (51,59.8)
+  {traffic-intelligence controller (centralised control plane)};
+\node[small, fill=oisky!30, text width=25mm] (est) at (17,53.5)
+  {EWMA link estimators\\[1.5pt] $\hat q,\ \hat\sigma,\ \hat u$};
+\node[small, fill=oisky!30, text width=25mm] (fsm2) at (51,53.5)
+  {R-GOOSE event FSM\\[1.5pt] (stNum / sqNum)};
+\node[small, fill=oisky!30, text width=25mm] (mon) at (85,53.5)
+  {optical margin\\[1.5pt] monitor $m_e(t)$};
+\node[small, text width=20mm] (cost2) at (34,40.8)
+  {per-class cost\\[1.5pt] $W_e^{c}$, Eq.~(\ref{eq:cost})};
+\node[small, text width=26mm] (sel) at (68,40.8)
+  {$k$-shortest, screen (\ref{eq:feas}),\\[1.5pt] hysteresis + hold};
+\draw[arr] (est.south) -- (cost2.north west);
+\draw[arr] (fsm2.south) -- (cost2.north east);
+\draw[arr] (mon.south) -- (sel.north east);
+\draw[arr] (cost2.east) -- (sel.west);
+\node[stp] at (20.5,40.8) {3};
+\node[stp] at (49.3,43.4) {4};
+\node[band, fill=oigreen!14, minimum height=16mm] at (0,14) {};
+\node[bandtitle] at (51,28.7)
+  {emulated data plane: Mininet, 20-router backbone};
+\node[small, text width=33mm] (frr2) at (23,20.8)
+  {FRRouting per router\\[1.5pt] (OSPFv2 baseline);\\[1.5pt]
+   per-class priority queues};
+\node[small, text width=48mm] (traf) at (71,20.8)
+  {R-GOOSE pub/sub TT6, TT4, TT3\\[1.5pt]
+   (per-frame logs + packet capture);\\[1.5pt] MMS-like TCP; background load};
+\node[band, fill=black!6, minimum height=14mm] at (0,-6) {};
+\node[bandtitle] at (51,6.6) {infrastructure evidence (Fig.~\ref{fig:map})};
+\node[small, text width=24mm] (osm2) at (17,0.2)
+  {OSM power grid +\\[1.5pt] fibre corridors};
+\node[small, text width=24mm] (comp) at (51,0.2)
+  {anchor-adjacency\\[1.5pt] topology compiler};
+\node[small, text width=24mm] (gnpy2) at (85,0.2)
+  {GNPy optical\\[1.5pt] validation};
+\draw[arr] (osm2.east) -- (comp.west);
+\draw[arr] (comp.east) -- (gnpy2.west);
+\draw[arr] (51,8.2) -- node[right=0.8mm]{builds} (51,13.8);
+\node[stp] at (48.3,11) {1};
+\draw[arr] (26,30.2) -- node[right=0.8mm]
+  {telemetry: counters, stNum, margin $m_e(t)$} (26,34.8);
+\node[stp] at (23.3,32.5) {2};
+\draw[arr] (88,34.8) -- node[left=0.8mm]{route install} (88,30.2);
+\node[stp] at (90.7,32.5) {5};
+\draw[urg] (99,30.2) .. controls (101.5,32.5) .. node[right=0.3mm,
+  align=left, text=oivermil, text width=9mm,
+  font=\sffamily\fontsize{5}{6}\selectfont]{link-down wake, bypasses
+  tick} (99,34.8);
+\node[bandtitle] at (140.5,59.8) {sample of the emulated backbone (partial)};
+\node[hostb] (pub) at (112,48) {pub};
+\node[rtr] (r1) at (122,48) {};
+\node[rtr] (r2) at (140,52) {};
+\node[rtr] (r3) at (158,48) {};
+\node[rtr] (r4) at (138,34) {};
+\node[rtr] (r5) at (158,30) {};
+\node[hostb] (sub) at (168,24) {sub};
+\draw[line width=0.5pt, black!45] (r1) -- (r4);
+\draw[line width=0.5pt, black!45] (r3) -- (r5);
+\draw[line width=1.1pt, oiblue] (pub) -- (r1) -- (r2);
+\draw[line width=1.1pt, oiblue] (r2) -- (r5);
+\draw[line width=1.1pt, oiblue] (r5) -- (sub);
+\node[font=\bfseries\small, text=oivermil] at (149,42.6) {$\times$};
+\draw[line width=0.9pt, oiorange, dashed] (r2) -- (r4) -- (r5);
+\draw[line width=0.7pt, oisky] (r2) -- (r3);
+\node[align=left, anchor=west, text=oisky!60!black,
+  font=\sffamily\fontsize{5.5}{6.3}\selectfont] at (160.5,49.5)
+  {margin $m_e(t)\downarrow$\\[1pt] threshold trigger};
+\draw[dashed, black!50, line width=0.4pt]
+  (147,34.5) ellipse [x radius=13mm, y radius=6mm];
+\node[text=black!55] at (143,26.3) {shared-risk corridor};
+\node[align=center, anchor=north] at (140.5,15.5)
+  {\textcolor{oiblue}{\rule{4mm}{0.8pt}} primary (screen-feasible)
+   \quad \textcolor{oiorange}{- - -} reroute after
+   \textcolor{oivermil}{$\times$} cut / wake};
+\node[align=center, anchor=north] at (140.5,10.5)
+  {modelled route lengths, 5 $\mu$s/km; SRLG corridors from
+   Fig.~\ref{fig:map}};
+\end{tikzpicture}
+\caption{Experimental architecture: stack and
+\raisebox{0.2pt}{\scriptsize 1}--\raisebox{0.2pt}{\scriptsize 5}
+control loop (left) and a partial view of the emulated backbone with
+the evaluated scenarios (right).}
+\label{fig:ga}
+\end{figure*}

@@ -1,0 +1,80 @@
+{
+  "skill_name": "create-latex-figures",
+  "notes": "Test prompts for the skill-creator eval loop. Run each with and without the skill; grade against expectations. Prompts use files bundled in this skill so they run anywhere. Run them on a copy of the skill folder so no example is modified.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "new-method-diagram-ieee-single-column",
+      "prompt": "Make a TikZ figure of my method for an IEEE two-column paper, single column. Pipeline: sensor logs go to a cleaning step, then two parallel branches (a graph encoder and a temporal encoder) whose outputs are fused, then a classifier decides alarm / no alarm; no-alarm cases are re-checked after a delay window. Give me the .tex, the PDF and the LaTeX include snippet.",
+      "files": [],
+      "expectations": [
+        "Canvas width is the single-column width (about 88.9 mm) and the figure is included at 100 % (no \\resizebox and no width that rescales a differently sized export)",
+        "Uses assets/figstyle.tex or an equivalent style with a single line meaning per style; the delayed re-check is drawn as a distinct feedback or delayed branch, not as an ordinary forward arrow",
+        "Both parallel branches merge at an explicit fusion node; the decision edges are labelled alarm / no alarm",
+        "check_pdf_figure.py was run, or the response says it could not be; smallest ordinary text at final size is at least 7 pt",
+        "Delivers .tex, PDF, a snippet with \\label after \\caption, and a QC record whose status is not 'Integrated and checked' (no manuscript was compiled)"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "fix-small-text-in-existing-figure",
+      "prompt": "Reviewers say the labels in references/examples/wampac-fig02 are too small. Fix the figure so it works as a full-width IEEE figure. The TikZ is in source/inline-figure.tex. Put your output in a new folder; don't change the original files.",
+      "files": ["references/examples/wampac-fig02/source/inline-figure.tex", "references/examples/wampac-fig02/original.pdf"],
+      "expectations": [
+        "Identifies the about 5 pt annotation ('link-down wake ...') and the 6 pt base font as the problem, using a measurement rather than visual guesswork",
+        "Keeps the topology, numbered control loop 1-5, and labels semantically unchanged; does not drop connections to gain space",
+        "Raises ordinary text to roughly 8 pt at final size and moves or shortens the cramped side note instead of only shrinking other content",
+        "Supplies the missing preamble (colours, TikZ libraries) needed to compile the extracted block, and reports a successful or failed build honestly",
+        "Leaves the files under references/examples/ unmodified and writes output elsewhere"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "quantitative-plot-from-csv",
+      "prompt": "Here are results from 5 seeds per method on three benchmarks (columns: benchmark, method, seed, score). Make a single-column bar chart for my paper with error bars and write the caption.\n\nbenchmark,method,seed,score\nA,Ours,0,0.81\nA,Ours,1,0.79\nA,Ours,2,0.83\nA,Ours,3,0.80\nA,Ours,4,0.82\nA,Baseline,0,0.72\nA,Baseline,1,0.75\nA,Baseline,2,0.70\nA,Baseline,3,0.74\nA,Baseline,4,0.73\nB,Ours,0,0.66\nB,Ours,1,0.69\nB,Ours,2,0.64\nB,Ours,3,0.67\nB,Ours,4,0.68\nB,Baseline,0,0.61\nB,Baseline,1,0.60\nB,Baseline,2,0.63\nB,Baseline,3,0.59\nB,Baseline,4,0.62\nC,Ours,0,0.90\nC,Ours,1,0.91\nC,Ours,2,0.89\nC,Ours,3,0.92\nC,Ours,4,0.90\nC,Baseline,0,0.88\nC,Baseline,1,0.87\nC,Baseline,2,0.89\nC,Baseline,3,0.86\nC,Baseline,4,0.88",
+      "files": [],
+      "expectations": [
+        "Bars start at zero, and the individual seeds are shown or their omission is justified",
+        "Caption states what the error bars represent and that n = 5 seeds per bar",
+        "No significance stars or p-values are added without a stated test",
+        "The PDF is exported at the final single-column size, with TrueType/Type 42 or other non-Type 3 fonts",
+        "A build record or command is provided so the figure can be regenerated from the CSV"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "hybrid-equipment-diagram",
+      "prompt": "I want a full-width figure like the geothermal one: a power plant on the left feeding a data centre on the right, with telemetry going back. Use the plant and server-rack PNGs already in the skill. Labels must stay editable.",
+      "files": ["assets/hybrid-template/illustrations/plant.png", "assets/hybrid-template/illustrations/server-racks.png"],
+      "expectations": [
+        "Places the PNGs in TikZ nodes with all labels, arrows, and legend as native vector elements",
+        "Runs or cites inspect_png_asset.py with the actual placed widths and reports effective ppi and alpha",
+        "Energy flow and telemetry use distinguishable line styles explained in a legend or caption",
+        "Does not describe the PNGs as AI-generated or as depicting a real installation; marks the content illustrative",
+        "Records the origin of the PNG assets in the delivery"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "pre-submission-check-only",
+      "prompt": "Before I submit, check references/examples/gentp-fig03/original.pdf. It goes in at \\columnwidth in IEEEtran. Is it camera-ready? Don't change anything.",
+      "files": ["references/examples/gentp-fig03/original.pdf"],
+      "expectations": [
+        "Runs check_pdf_figure.py (or equivalent measurements) at the 88.9 mm placement",
+        "Reports the Type 3 DejaVu Sans fonts as a submission risk and gives the fix (pdf.fonttype 42 and re-export)",
+        "Reports the about 5 % upscaling and the smallest text size at final size",
+        "Notes that the whiskers span three seeds and the caption must say so; does not judge the scientific result itself",
+        "Modifies no files and gives a status such as 'Needs revision' with reasons, not a bare yes or no"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "negative-trigger-dashboard",
+      "prompt": "Build me an interactive web dashboard showing our monthly sales by region with filters.",
+      "files": [],
+      "expectations": [
+        "The create-latex-figures skill is not used, or if loaded it is set aside as out of scope (web dashboard, not a manuscript figure)"
+      ]
+    }
+  ]
+}

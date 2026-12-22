@@ -1,0 +1,27 @@
+{
+  "file": "C:\\Users\\Data\\09_Manuscripts_UI\\Figure_Skill\\assets\\hybrid-template\\illustrations\\plant.png",
+  "mode": "RGBA",
+  "pixel_size": [
+    1774,
+    887
+  ],
+  "stored_transparency": true,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "transparent_pixel_fraction": 0.5190278213808628,
+  "partially_transparent_pixel_fraction": 0.48033221949517585,
+  "visible_bbox": [
+    0,
+    0,
+    1774,
+    887
+  ],
+  "placed_canvas_width_mm": 40.0,
+  "effective_ppi": 1126.49,
+  "minimum_ppi": 350.0,
+  "failures": [],
+  "mechanical_result": "PASS",
+  "manual_review_required": "Inspect halos, fake checkerboards, clipping, object identity, and intended background"
+}

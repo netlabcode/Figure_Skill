@@ -1,0 +1,71 @@
+# manuscript.mplstyle -- Matplotlib defaults for manuscript plots (create-latex-figures skill)
+# Use:  plt.style.use("assets/mplstyle/manuscript.mplstyle")
+# Set the figure size to the FINAL placement (e.g. 88.9 mm x 60 mm for an IEEE column)
+# and include it at 100 %: \includegraphics[width=\columnwidth]{...} with an 88.9 mm export.
+# Local conventions, not publisher rules; follow the target journal when it differs.
+
+# --- Fonts: TrueType (Type 42) embedding; avoid Type 3 fonts in the PDF -------------
+pdf.fonttype        : 42
+ps.fonttype         : 42
+font.family         : sans-serif
+font.sans-serif     : Arial, Helvetica, Nimbus Sans, Liberation Sans, TeX Gyre Heros, DejaVu Sans
+mathtext.fontset    : custom
+mathtext.rm         : sans
+mathtext.it         : sans:italic
+mathtext.bf         : sans:bold
+svg.fonttype        : none
+
+# --- Text ladder at final size (8 pt everywhere; 7 pt only for credits/scale bars) ----------------------------
+font.size           : 8
+axes.titlesize      : 8
+axes.titleweight    : bold
+axes.labelsize      : 8
+xtick.labelsize     : 8
+ytick.labelsize     : 8
+legend.fontsize     : 8
+figure.titlesize    : 9
+
+# --- Strokes ------------------------------------------------------------------------
+axes.linewidth      : 0.6
+lines.linewidth     : 1.0
+lines.markersize    : 3.5
+patch.linewidth     : 0.5
+xtick.major.width   : 0.6
+ytick.major.width   : 0.6
+xtick.major.size    : 2.5
+ytick.major.size    : 2.5
+xtick.minor.width   : 0.4
+ytick.minor.width   : 0.4
+errorbar.capsize    : 2
+hatch.linewidth     : 0.5
+
+# --- Axes and grid ------------------------------------------------------------------
+axes.spines.top     : False
+axes.spines.right   : False
+axes.grid           : False
+grid.linewidth      : 0.4
+grid.color          : 0.85
+axes.axisbelow      : True
+axes.labelpad       : 2.5
+xtick.direction     : out
+ytick.direction     : out
+
+# --- Okabe-Ito colour cycle (colour-blind safe; still add a non-colour cue) --------
+axes.prop_cycle     : cycler('color', ['0072B2', 'E69F00', '009E73', 'D55E00', 'CC79A7', '56B4E9', 'F0E442', '000000'])
+
+# --- Legend -------------------------------------------------------------------------
+legend.frameon      : False
+legend.handlelength : 1.6
+legend.borderaxespad: 0.3
+legend.columnspacing: 1.0
+
+# --- Layout and export: exact size, no tight-bbox resizing ---------------------------
+figure.constrained_layout.use : True
+figure.constrained_layout.h_pad : 0.02
+figure.constrained_layout.w_pad : 0.02
+figure.dpi          : 150
+savefig.dpi         : 600
+savefig.bbox        : standard
+savefig.pad_inches  : 0.01
+savefig.transparent : False
+image.interpolation : nearest

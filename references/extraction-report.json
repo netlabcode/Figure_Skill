@@ -1,0 +1,653 @@
+[
+  {
+    "id": "soar-fig01",
+    "source": "soar",
+    "number": 1,
+    "title": "Equipment and operational workflow",
+    "asset": "figures/fig_graphical_abstract.pdf",
+    "context": "fig_architecture.tex",
+    "source_files": [
+      "figures/architecture_source/Fig1_netSOAR_editable.tex",
+      "figures/architecture_source/components/equipment.tex",
+      "figures/architecture_source/assets/power_system.pdf",
+      "figures/architecture_source/assets/power_system.tex",
+      "figures/architecture_source/assets/approved_reference.png"
+    ],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - SOAR\\Manuscript_Revision3_20261011\\figures\\fig_graphical_abstract.pdf",
+    "sha256": "baa5b94c1fa6528445a0f002c75330580843b17d66cfcc3373d8406e2da2b9a1",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - SOAR\\Manuscript_Revision3_20261011\\fig_architecture.tex",
+    "context_sha256": "2f84e8f426dc982be48cb66f4e1598fd83a2d60ef75a8557f1f1836fb0dc6222",
+    "source_copies": [
+      {
+        "path": "source/figures/architecture_source/Fig1_netSOAR_editable.tex",
+        "sha256": "c7a825f24a3d1d837811eccaa20724214b89f443cc937b4bdf2ea049387b51f2"
+      },
+      {
+        "path": "source/figures/architecture_source/components/equipment.tex",
+        "sha256": "83d603810316380db17a5b50b8bc6f35417ef9bbe20ca45c1f9ff9383a54e18c"
+      },
+      {
+        "path": "source/figures/architecture_source/assets/power_system.pdf",
+        "sha256": "1943ca273f33113b1a9bf6a04676ac4df807e072506ea3d23422f73f293774e3"
+      },
+      {
+        "path": "source/figures/architecture_source/assets/power_system.tex",
+        "sha256": "5d02603053e8879567f1682302525cf0a4b5123433b7c3ebdf47aa12b1e528e2"
+      },
+      {
+        "path": "source/figures/architecture_source/assets/approved_reference.png",
+        "sha256": "4e0308f6f619233e622bd9c30df60c530c4b0477d900d7448bb9f11546cf8d9b"
+      }
+    ],
+    "transparent_components": [],
+    "page_mm": [
+      181.864,
+      102.299
+    ],
+    "minimum_pdf_text_pt": 5.477,
+    "text_characters": 1368,
+    "font_names": [
+      "CMSY10",
+      "NimbusMonL-Regu",
+      "NimbusSanL-Bold",
+      "NimbusSanL-BoldItal",
+      "NimbusSanL-Regu",
+      "NimbusSanL-ReguItal"
+    ],
+    "raster_image_count": 1,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "tsg-fig01",
+    "source": "tsg",
+    "number": 1,
+    "title": "Physical system architecture",
+    "asset": "figures/fig_1_architecture.jpg",
+    "context": "section2_design.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\figures\\fig_1_architecture.jpg",
+    "sha256": "de1c1bb42daf1c758010bc7d76ed181fc85a545959a198b995474dbded44e663",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\section2_design.tex",
+    "context_sha256": "5df3f5868e42f782718706d68165da4eb1f9bd54622bf74c61453e0e6dc42c2f",
+    "source_copies": [],
+    "transparent_components": [],
+    "pixel_size": [
+      1172,
+      711
+    ],
+    "image_mode": "RGB",
+    "preview_renderer": "Pillow preview; original raster retained unchanged"
+  },
+  {
+    "id": "tsg-fig02",
+    "source": "tsg",
+    "number": 2,
+    "title": "Numbered vertical workflow",
+    "asset": "figures/fig2_group_distribution.pdf",
+    "context": "section3_PQsecurity.tex",
+    "source_files": [
+      "figures/fig2_group_distribution.tex",
+      "figures/figstyle.tex"
+    ],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\figures\\fig2_group_distribution.pdf",
+    "sha256": "dec68bf21aecf06474ee0ad4ae919c086623e6fc1a88c97911c3e2548ab2768e",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\section3_PQsecurity.tex",
+    "context_sha256": "edd2f6b3bca03c86afa986588436bcabee1488fab6eb147e9f976518d42bd044",
+    "source_copies": [
+      {
+        "path": "source/figures/fig2_group_distribution.tex",
+        "sha256": "ce89da56f0ab617a5d60713eef4e57f4d793f993efc3498eeced32754d72b917"
+      },
+      {
+        "path": "source/figures/figstyle.tex",
+        "sha256": "6de2a966dab038169f3a8151ada7088e51d8aab85fc1d2a4692fc4ad4ea0bb4f"
+      }
+    ],
+    "transparent_components": [],
+    "page_mm": [
+      85.176,
+      85.434
+    ],
+    "minimum_pdf_text_pt": 4.981,
+    "text_characters": 796,
+    "font_names": [
+      "CMMI5",
+      "CMMI7",
+      "CMR7",
+      "CMSS8",
+      "CMSSBX10",
+      "CMSY7"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "tsg-fig03",
+    "source": "tsg",
+    "number": 3,
+    "title": "Main path and delayed branch",
+    "asset": "figures/fig_3_multistage.pdf",
+    "context": "section3_PQsecurity.tex",
+    "source_files": [
+      "figures/fig_3_multistage.tex",
+      "figures/figstyle.tex"
+    ],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\figures\\fig_3_multistage.pdf",
+    "sha256": "900b3694db5127386b37ccb21421cc091c2e46c7c2f20d7d795219580777279a",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TSG Post quantum\\3rd_Round\\Astra63\\LaTeX\\section3_PQsecurity.tex",
+    "context_sha256": "edd2f6b3bca03c86afa986588436bcabee1488fab6eb147e9f976518d42bd044",
+    "source_copies": [
+      {
+        "path": "source/figures/fig_3_multistage.tex",
+        "sha256": "76c883633b49fca0f384ebcfff78562d66728349b218169dabd4f3eec44cc0cd"
+      },
+      {
+        "path": "source/figures/figstyle.tex",
+        "sha256": "6de2a966dab038169f3a8151ada7088e51d8aab85fc1d2a4692fc4ad4ea0bb4f"
+      }
+    ],
+    "transparent_components": [],
+    "page_mm": [
+      88.095,
+      132.394
+    ],
+    "minimum_pdf_text_pt": 4.981,
+    "text_characters": 525,
+    "font_names": [
+      "CMMI5",
+      "CMMI7",
+      "CMMI8",
+      "CMR7",
+      "CMSS8",
+      "CMSSBX10",
+      "CMSY5"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "jjcit-fig01",
+    "source": "jjcit",
+    "number": 1,
+    "title": "Architecture with numbered processing cards",
+    "asset": "figures/fdg_architecture.pdf",
+    "context": "sections/methods.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2027 - JJCIT\\Draft\\LaTeX_Source\\figures\\fdg_architecture.pdf",
+    "sha256": "8c0c8359e77f5178245631993fbc2b66f98f96289b1855c59d71af0fe5c30bb0",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2027 - JJCIT\\Draft\\LaTeX_Source\\sections\\methods.tex",
+    "context_sha256": "ad3b60116cec910677c7a4f9617a28f4273aeb778d802103b398af4685e683d8",
+    "source_copies": [],
+    "transparent_components": [],
+    "page_mm": [
+      146.264,
+      105.766
+    ],
+    "minimum_pdf_text_pt": 8.966,
+    "text_characters": 787,
+    "font_names": [
+      "CMMI10",
+      "CMR10",
+      "CMSY10",
+      "NimbusRomNo9L-Medi",
+      "NimbusRomNo9L-Regu",
+      "NimbusRomNo9L-ReguItal",
+      "StandardSymL",
+      "StandardSymL-Slant_167"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "geothermal-fig01",
+    "source": "geothermal",
+    "number": 1,
+    "title": "Resource-to-service boundary",
+    "asset": "figures/system_boundary.pdf",
+    "context": "manuscript.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 Green Data Center\\Geothermal_IEEE_Access_Draft_v2\\figures\\system_boundary.pdf",
+    "sha256": "489716050fc8911c716bd65a8e873e57bb002bbee2af16333ab49d1d402f815b",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 Green Data Center\\Geothermal_IEEE_Access_Draft_v2\\manuscript.tex",
+    "context_sha256": "ce7d8be60fd1ace12d078460c2f504a0f48b95890f444de443929e6e829b506e",
+    "source_copies": [],
+    "transparent_components": [
+      {
+        "file": "component-xref-10.png",
+        "source_xref": 10,
+        "mask_xref": 9,
+        "pixel_size": [
+          1774,
+          887
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "visible_bbox": [
+          0,
+          0,
+          1774,
+          887
+        ],
+        "sha256": "a0643d94377d0679ad331ec29a9bc7f73b6d4fdfc965acacd1dfc4ee33edee0f"
+      },
+      {
+        "file": "component-xref-12.png",
+        "source_xref": 12,
+        "mask_xref": 11,
+        "pixel_size": [
+          1430,
+          1100
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "visible_bbox": [
+          0,
+          0,
+          1366,
+          1100
+        ],
+        "sha256": "efd4dfe56aaa84afe21486203bd104917161744293d4298de60b3c14dbfae48d"
+      }
+    ],
+    "page_mm": [
+      179.998,
+      94.001
+    ],
+    "minimum_pdf_text_pt": 7.771,
+    "text_characters": 426,
+    "font_names": [
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPSMT"
+    ],
+    "raster_image_count": 2,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "geothermal-fig02",
+    "source": "geothermal",
+    "number": 2,
+    "title": "Six-panel integration taxonomy",
+    "asset": "figures/architecture_taxonomy.pdf",
+    "context": "manuscript.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 Green Data Center\\Geothermal_IEEE_Access_Draft_v2\\figures\\architecture_taxonomy.pdf",
+    "sha256": "bc1a6eee1614b3113fb5cc4226fdfd9859f74ca51f03e41aed05d1ce0cb4ca91",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 Green Data Center\\Geothermal_IEEE_Access_Draft_v2\\manuscript.tex",
+    "context_sha256": "ce7d8be60fd1ace12d078460c2f504a0f48b95890f444de443929e6e829b506e",
+    "source_copies": [],
+    "transparent_components": [
+      {
+        "file": "component-xref-8.png",
+        "source_xref": 8,
+        "mask_xref": 7,
+        "pixel_size": [
+          1774,
+          887
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "visible_bbox": [
+          0,
+          0,
+          1774,
+          887
+        ],
+        "sha256": "a0643d94377d0679ad331ec29a9bc7f73b6d4fdfc965acacd1dfc4ee33edee0f"
+      },
+      {
+        "file": "component-xref-12.png",
+        "source_xref": 12,
+        "mask_xref": 11,
+        "pixel_size": [
+          1430,
+          1100
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "visible_bbox": [
+          0,
+          0,
+          1366,
+          1100
+        ],
+        "sha256": "efd4dfe56aaa84afe21486203bd104917161744293d4298de60b3c14dbfae48d"
+      }
+    ],
+    "page_mm": [
+      179.998,
+      127.998
+    ],
+    "minimum_pdf_text_pt": 7.771,
+    "text_characters": 588,
+    "font_names": [
+      "TimesNewRomanPS-BoldMT",
+      "TimesNewRomanPSMT"
+    ],
+    "raster_image_count": 2,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "trace-fig02",
+    "source": "trace",
+    "number": 2,
+    "title": "Multistream end-to-end workflow",
+    "asset": "manuscript/figures/fig_ta_workflow.pdf",
+    "context": "manuscript/main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TRACE Fire TGRS\\2026-10-17_paper01_v09\\manuscript\\figures\\fig_ta_workflow.pdf",
+    "sha256": "c85ccab15809c820fd550b6465c29f9ec53ee78cad3c41cf20464a2887fb7fd1",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TRACE Fire TGRS\\2026-10-17_paper01_v09\\manuscript\\main.tex",
+    "context_sha256": "e5fed45abf78bd01b3f1006edf87b71b4647aa175468d8dbc77902526845cb70",
+    "source_copies": [],
+    "transparent_components": [],
+    "page_mm": [
+      174.999,
+      77.0
+    ],
+    "minimum_pdf_text_pt": 5.978,
+    "text_characters": 479,
+    "font_names": [
+      "LMMathExtension10-Regula",
+      "LMMathItalic6-Regular",
+      "LMMathItalic8-Regular",
+      "LMMathSymbols8-Regular",
+      "LMRoman6-Regular",
+      "LMRoman8-Regular",
+      "LMSans10-Bold",
+      "LMSans8-Oblique",
+      "LMSans8-Regular"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "trace-fig03",
+    "source": "trace",
+    "number": 3,
+    "title": "Detailed computational architecture",
+    "asset": "manuscript/figures/fig_ta_architecture.pdf",
+    "context": "manuscript/main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TRACE Fire TGRS\\2026-10-17_paper01_v09\\manuscript\\figures\\fig_ta_architecture.pdf",
+    "sha256": "4d6479ff499e2685fed2d18d4de1e7a5033e8a8af7b944e320d870c3ad182cab",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - TRACE Fire TGRS\\2026-10-17_paper01_v09\\manuscript\\main.tex",
+    "context_sha256": "e5fed45abf78bd01b3f1006edf87b71b4647aa175468d8dbc77902526845cb70",
+    "source_copies": [],
+    "transparent_components": [],
+    "page_mm": [
+      85.375,
+      97.789
+    ],
+    "minimum_pdf_text_pt": 5.37,
+    "text_characters": 655,
+    "font_names": [
+      "LMMathExtension10-Regula",
+      "LMMathItalic5-Regular",
+      "LMMathItalic8-Regular",
+      "LMMathSymbols8-Regular",
+      "LMRoman5-Regular",
+      "LMRoman8-Bold",
+      "LMRoman8-Regular",
+      "LMSans10-Bold",
+      "LMSans8-Regular"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "supergrid-fig01",
+    "source": "supergrid",
+    "number": 1,
+    "title": "Geographic corridor map",
+    "asset": "figures/Fig1.pdf",
+    "context": "paper/manuscript_energy_policy.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_SuperGrid\\figures\\Fig1.pdf",
+    "sha256": "1db6c239f89dede62799e3b83af60938d6fff9cd9d2f114a8da83735fcd2eb15",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_SuperGrid\\paper\\manuscript_energy_policy.tex",
+    "context_sha256": "ed8eb772cfbdcebad75a6796fb0f8e56d7388c771c80b58feeb4a51d96b5189c",
+    "source_copies": [],
+    "transparent_components": [
+      {
+        "file": "component-xref-13.png",
+        "source_xref": 13,
+        "mask_xref": 61,
+        "pixel_size": [
+          3635,
+          2917
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "visible_bbox": [
+          0,
+          0,
+          3635,
+          2917
+        ],
+        "sha256": "d8893bac62c04e13a4475f26e8d5aaeeed56e7e515f63fb3b6864764d45d2cb5"
+      }
+    ],
+    "page_mm": [
+      312.625,
+      251.911
+    ],
+    "minimum_pdf_text_pt": 13.0,
+    "text_characters": 170,
+    "font_names": [
+      "DejaVuSans"
+    ],
+    "raster_image_count": 1,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "gentp-fig01",
+    "source": "gentp",
+    "number": 1,
+    "title": "Four-part framework overview (inline TikZ)",
+    "inline_label": "fig:schematic",
+    "compiled_pdf": "main.pdf",
+    "caption_search": "Overview of the proposed framework",
+    "context": "main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.pdf",
+    "sha256": "c4e7f0e25588bdde8ce41c9a535febfd6fd0fc7930852e62bb70e16bf3e35266",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.tex",
+    "context_sha256": "073018f9204bc4ec6c20f58142204386c0f5b5da30be990fb9d5fc22df56347a",
+    "source_copies": [
+      {
+        "path": "source/inline-figure.tex",
+        "sha256": "4d5c306742cb0f448bcee8283e03b43af00eba1cdd24919571add447f8acb3df",
+        "note": "TikZ block only; needs the manuscript preamble (colors, libraries)"
+      }
+    ],
+    "transparent_components": [],
+    "compiled_page": 3,
+    "crop_box_pt": [
+      48.82,
+      55.73,
+      563.19,
+      251.87
+    ],
+    "compiled_pdf_sha256": "b5f26790ac0ebd7ff2498fc683ae39ce8fc3649b14acbb96d1c66aa619991beb",
+    "construction": "inline TikZ in manuscript source",
+    "page_mm": [
+      181.461,
+      69.194
+    ],
+    "minimum_pdf_text_pt": 4.981,
+    "text_characters": 1261,
+    "font_names": [
+      "CMEX7",
+      "CMMI5",
+      "CMMI6",
+      "CMMI7",
+      "CMR5",
+      "CMR6",
+      "CMR7",
+      "CMSY5",
+      "CMSY6",
+      "CMSY7",
+      "MSBM7",
+      "NimbusRomNo9L-Regu",
+      "NimbusSanL-Bold",
+      "NimbusSanL-Regu"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "gentp-fig02",
+    "source": "gentp",
+    "number": 2,
+    "title": "Network map of planning results",
+    "asset": "figures/fig_map.pdf",
+    "context": "main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\figures\\fig_map.pdf",
+    "sha256": "305f976d21d9a2cde9905bb26605b5cecae91ac67e5293525124311fa61dca24",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.tex",
+    "context_sha256": "073018f9204bc4ec6c20f58142204386c0f5b5da30be990fb9d5fc22df56347a",
+    "source_copies": [],
+    "transparent_components": [],
+    "page_mm": [
+      151.973,
+      110.548
+    ],
+    "minimum_pdf_text_pt": 4.2,
+    "text_characters": 842,
+    "font_names": [
+      "DejaVuSans"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "gentp-fig03",
+    "source": "gentp",
+    "number": 3,
+    "title": "Single-column transfer result plot",
+    "asset": "figures/fig_transfer.pdf",
+    "context": "main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\figures\\fig_transfer.pdf",
+    "sha256": "645bef28278e59e6d37d2d85fb20bdea08c7e6df773b312ada2094a8d374f0a6",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026 - Generative Transmission Plan\\Paper_Generative_Planing\\manuscript\\latex\\main.tex",
+    "context_sha256": "073018f9204bc4ec6c20f58142204386c0f5b5da30be990fb9d5fc22df56347a",
+    "source_copies": [],
+    "transparent_components": [],
+    "page_mm": [
+      84.713,
+      60.246
+    ],
+    "minimum_pdf_text_pt": 7.0,
+    "text_characters": 196,
+    "font_names": [
+      "DejaVuSans"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "wampac-fig01",
+    "source": "wampac",
+    "number": 1,
+    "title": "Wide geographic backbone map",
+    "asset": "figures/FMAP_geo.pdf",
+    "context": "main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\figures\\FMAP_geo.pdf",
+    "sha256": "10978879995d89a1cc81f9b2b63e47a99ad9e14c944d735ff38975135bbbad6c",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\main.tex",
+    "context_sha256": "37e647b8fa828084e6da6edaf11eca9bd2c5f107ef89d35d37bcff9c94cb3a45",
+    "source_copies": [],
+    "transparent_components": [],
+    "page_mm": [
+      141.291,
+      48.609
+    ],
+    "minimum_pdf_text_pt": 6.0,
+    "text_characters": 128,
+    "font_names": [
+      "STIXGeneral-Italic",
+      "STIXGeneral-Regular"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  },
+  {
+    "id": "wampac-fig02",
+    "source": "wampac",
+    "number": 2,
+    "title": "Stack, control loop, and backbone view (inline TikZ)",
+    "inline_label": "fig:ga",
+    "compiled_pdf": "main.pdf",
+    "caption_search": "Experimental architecture: stack and",
+    "context": "main.tex",
+    "source_files": [],
+    "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\main.pdf",
+    "sha256": "604be9a0b9839b704f654b98a87e254e684b40651342ef6b9bddf3f31670693f",
+    "imported_on": "2026-12-22",
+    "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\main.tex",
+    "context_sha256": "37e647b8fa828084e6da6edaf11eca9bd2c5f107ef89d35d37bcff9c94cb3a45",
+    "source_copies": [
+      {
+        "path": "source/inline-figure.tex",
+        "sha256": "fc97107f16357126f7fb2f82b19fe56f590d86cfc27876d2df717f79b402a634",
+        "note": "TikZ block only; needs the manuscript preamble (colors, libraries)"
+      }
+    ],
+    "transparent_components": [],
+    "compiled_page": 4,
+    "crop_box_pt": [
+      52.77,
+      54.82,
+      556.17,
+      250.57
+    ],
+    "compiled_pdf_sha256": "2a283ea63bb4780e43e33357bf69090efc57f2c3624f660abdae51619d028581",
+    "construction": "inline TikZ in manuscript source",
+    "page_mm": [
+      177.588,
+      69.059
+    ],
+    "minimum_pdf_text_pt": 4.981,
+    "text_characters": 890,
+    "font_names": [
+      "CMMI5",
+      "CMMI6",
+      "CMR5",
+      "CMR6",
+      "CMSY5",
+      "CMSY6",
+      "CMSY9",
+      "NimbusSanL-Bold",
+      "NimbusSanL-Regu"
+    ],
+    "raster_image_count": 0,
+    "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+  }
+]

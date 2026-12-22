@@ -1,0 +1,52 @@
+{
+  "id": "wampac-fig02",
+  "source": "wampac",
+  "number": 2,
+  "title": "Stack, control loop, and backbone view (inline TikZ)",
+  "inline_label": "fig:ga",
+  "compiled_pdf": "main.pdf",
+  "caption_search": "Experimental architecture: stack and",
+  "context": "main.tex",
+  "source_files": [],
+  "source_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\main.pdf",
+  "sha256": "604be9a0b9839b704f654b98a87e254e684b40651342ef6b9bddf3f31670693f",
+  "imported_on": "2026-12-22",
+  "context_path": "C:\\Users\\Data\\09_Manuscripts_UI\\Journal\\2026_Routable IEC61850 WAMPAC\\main.tex",
+  "context_sha256": "37e647b8fa828084e6da6edaf11eca9bd2c5f107ef89d35d37bcff9c94cb3a45",
+  "source_copies": [
+    {
+      "path": "source/inline-figure.tex",
+      "sha256": "fc97107f16357126f7fb2f82b19fe56f590d86cfc27876d2df717f79b402a634",
+      "note": "TikZ block only; needs the manuscript preamble (colors, libraries)"
+    }
+  ],
+  "transparent_components": [],
+  "compiled_page": 4,
+  "crop_box_pt": [
+    52.77,
+    54.82,
+    556.17,
+    250.57
+  ],
+  "compiled_pdf_sha256": "2a283ea63bb4780e43e33357bf69090efc57f2c3624f660abdae51619d028581",
+  "construction": "inline TikZ in manuscript source",
+  "page_mm": [
+    177.588,
+    69.059
+  ],
+  "minimum_pdf_text_pt": 4.981,
+  "text_characters": 890,
+  "font_names": [
+    "CMMI5",
+    "CMMI6",
+    "CMR5",
+    "CMR6",
+    "CMSY5",
+    "CMSY6",
+    "CMSY9",
+    "NimbusSanL-Bold",
+    "NimbusSanL-Regu"
+  ],
+  "raster_image_count": 0,
+  "preview_renderer": "Poppler pdftoppm, first page, longest side 2000 px"
+}

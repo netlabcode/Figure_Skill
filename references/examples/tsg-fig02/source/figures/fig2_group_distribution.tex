@@ -1,0 +1,36 @@
+\documentclass[border=1.5mm]{standalone}
+\usepackage{amsmath,amssymb}
+\input{figstyle.tex}
+\begin{document}
+\begin{tikzpicture}[node distance=3.6mm]
+\tikzset{
+ distStep/.style={box,text width=78mm,inner xsep=2mm,inner ysep=1.7mm,rounded corners=2pt,font=\sffamily\scriptsize},
+ init/.style={distStep,draw=black!60,fill=black!6},
+ keyGroup/.style={distStep,draw=oiBlue!70!black,fill=oiSkyBlue!20},
+ wrap/.style={distStep,draw=oiOrange!75!black,fill=oiOrange!22},
+ send/.style={distStep,draw=oiReddishPurple!70!black,fill=oiReddishPurple!16},
+ accept/.style={distStep,draw=oiBluishGreen!70!black,fill=oiBluishGreen!18}
+}
+\node[init] (a) {{\footnotesize\bfseries 1. Trusted commissioning}\\[1pt]
+Bind gateway $g$ to its public key $\mathsf{pk}_g$ and provision\\
+an independent pairwise secret $A_g$.};
+\node[keyGroup,below=of a] (b) {{\footnotesize\bfseries 2. One group key per epoch}\\[1pt]
+The Key Manager (KM) generates $K_{M,e}$ and collects\\
+the authenticated source commitments.};
+\node[wrap,below=of b] (c) {{\footnotesize\bfseries 3. Key wrapping for each authorized gateway}\\[1pt]
+$(\mathsf{ct}_{g,e},Z_{g,e})\leftarrow\mathsf{Encaps}(\mathsf{pk}_g)$\\
+The KM derives $W_{g,e}$ from $Z_{g,e}$ with HKDF and uses\\
+AEAD to wrap the same $K_{M,e}$ for gateway $g$.};
+\node[send,below=of c] (d) {{\footnotesize\bfseries 4. Authenticated delivery}\\[1pt]
+The KM sends each gateway an authenticated envelope with\\
+identities, epoch, validity, ciphertext, wrapped key, nonce,\\
+and the manifest of source commitments.};
+\node[accept,below=of d] (e) {{\footnotesize\bfseries 5. Gateway verification and activation}\\[1pt]
+The gateway checks the pairwise HMAC and epoch, decapsulates,\\
+and verifies the AEAD tag and bindings. At the authenticated\\
+activation time it installs $K_{M,e}$ and the manifest atomically.};
+\foreach \fromnode/\tonode in {a/b,b/c,c/d,d/e}
+ \draw[arr] (\fromnode.south)--(\tonode.north);
+\end{tikzpicture}
+\end{document}
+
